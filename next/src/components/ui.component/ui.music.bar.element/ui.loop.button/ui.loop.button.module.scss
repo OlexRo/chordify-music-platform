@@ -1,0 +1,14 @@
+/* Стили для кнопки зацикливания */
+.musicBarLoopButton {
+  @apply text-textMuted;
+}
+
+/* Стили для активной кнопки зацикливания */
+.musicBarLoopButtonActive {
+  @apply text-primaryAccent;
+}
+
+/* Стили для иконки стрелки в кнопке зацикливания */
+.arrowPathIcon {
+  @apply h-[20px] w-[20px];
+}

@@ -1,0 +1,20 @@
+/* Контейнер уведомления */
+.toastNotificationContainer {
+  @apply fixed top-5 right-5 p-4 rounded-lg shadow-lg text-white flex 
+  items-center space-x-4 transition-all duration-300 z-50; 
+}
+
+/* Уведомление об успешной операции */
+.toastNotificationContainerOkay {
+  @apply bg-green-500; 
+}
+
+/* Уведомление об ошибке */
+.toastNotificationContainerNotOkay {
+  @apply bg-red-500; 
+}
+
+/* Анимация для круга, который крутится в уведомлении */
+.toastNotificationAnimate {
+  @apply w-10 h-10 border-4 border-t-transparent border-white rounded-full animate-spin; 
+}

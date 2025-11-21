@@ -1,0 +1,79 @@
+/* Основные стили для контейнера Sidebar */
+.sidebarContainer {
+  @apply relative flex flex-col justify-between h-full gap-7
+  bg-textPrimary border-r border-surfacePrimary
+  transition-all duration-500 ease-in-out
+  opacity-0 sm:opacity-100;
+}
+
+/* Стили для свернутого состояния Sidebar */
+.sidebarContainerCollapsed {
+  @apply w-[0px] sm:w-[75px]
+}
+
+/* Стили для развернутого состояния Sidebar */
+.sidebarContainerExpanded {
+  @apply w-[220px]
+}
+
+/* Стиль для поворачивающейся иконки га кнопке для свертывания/развертывания */
+.sidebarToggleButtonRotate {
+  @apply -rotate-180 text-neutralBlack
+}
+
+/* Основные стили для меню Sidebar */
+.sidebarContainerMenu {
+  @apply h-full relative flex flex-col w-full pt-[40px] gap-7 transition-all 
+  duration-500 ease-in-out;
+}
+
+/* Стили для меню в свернутом состоянии */
+.sidebarContainerMenuCollapsed {
+  @apply px-3
+}
+
+/* Стили для меню в развернутом состоянии */
+.sidebarContainerMenuExpanded {
+  @apply px-5 pb-[25px]
+}
+
+/* Основные стили для логотипа в Sidebar */
+.sidebarCenterLogo {
+  @apply relative flex items-center transition-all duration-500 ease-in-out;
+}
+
+/* Стили для логотипа в свернутом состоянии */
+.sidebarCenterLogoCollapsed {
+  @apply justify-center
+}
+
+/* Стили для логотипа в развернутом состоянии */
+.sidebarCenterLogoExpanded {
+  @apply justify-normal
+}
+
+/* Основные стили для контейнера ссылок в Sidebar */
+.sidebarContainerLinks {
+  @apply relative flex flex-col justify-center w-full gap-2 
+  transition-all duration-500 ease-in-out;
+}
+
+/* Стили для активного блока, который выделяет выбранную ссылку */
+.sidebarActiveBlock {
+  @apply absolute left-0 top-0 rounded-lg bg-buttonAccentHover
+  transition-all duration-300 ease-in-out
+}
+
+/* Стили для активного блока в свернутом состоянии */
+.sidebarActiveBlockCollapsed {
+  @apply w-[50px] h-[50px]
+}
+
+/* Стили для активного блока в развернутом состоянии */
+.sidebarActiveBlockExpanded {
+  @apply w-full
+}
+
+.sidebarAvatarContainer {
+  @apply mt-auto mb-[20px]; /* Прижимаем к низу */
+}

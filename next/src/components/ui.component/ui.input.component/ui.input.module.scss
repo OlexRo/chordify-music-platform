@@ -1,0 +1,73 @@
+/* Контейнер для поля */
+.inputContainer {
+  @apply w-full flex items-center border-b py-1 bg-none transition-all duration-300 relative;
+}
+
+/* Обертка для инпута и лейбла */
+.inputWrapper {
+  @apply relative w-full;
+}
+
+/* Стиль для иконки внутри поля ввода */
+.icon {
+  @apply text-gray-600 mr-3;
+}
+
+/* Стиль для самого поля ввода */
+.input {
+  @apply w-full bg-transparent outline-none text-textMuted pt-1 pb-1;
+  /* Добавляем троеточие для длинного текста */
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  &::placeholder {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+  &:focus::placeholder {
+    opacity: 1;
+  }
+  &:focus {
+    @apply outline-none;
+  }
+  /* Для полей типа date */
+  &[type="date"] {
+    @apply text-white;
+    &::-webkit-calendar-picker-indicator {
+      filter: invert(1);
+    }
+  }
+}
+
+/* Стиль для анимированного лейбла */
+.label {
+  @apply absolute left-0 bottom-1 text-gray-500 transition-all duration-300 pointer-events-none;
+  &.focused, &.has-value {
+    @apply text-dynamicLite bottom-full transform -translate-y-1 text-textMuted ;
+  }
+}
+
+/* Для полей с иконкой корректируем позицию лейбла */
+.inputContainer:has(.icon) .label {
+  @apply left-9;
+}
+
+/* Плейсхолдер вверху */
+.placeholder-top {
+  @apply absolute left-0 bottom-full transform -translate-y-1 text-neutralWhite text-sm opacity-0 transition-opacity duration-300;
+  .input:not(:placeholder-shown) + &,
+  .input:focus + &,
+  .has-value + & {
+    @apply opacity-100;
+  }
+}
+
+.input[type="number"] {
+  -moz-appearance: textfield; /* Firefox */
+}
+
+.input[type="number"]::-webkit-outer-spin-button,
+.input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none; /* Chrome, Safari, Edge */
+  margin: 0;
+}

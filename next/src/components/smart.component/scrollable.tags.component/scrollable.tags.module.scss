@@ -1,0 +1,57 @@
+/* Внешний контейнер */
+.scrollableOuterContainer {
+  @apply relative max-w-[365px];
+}
+
+/* Контейнер скролла */
+.scrollableWrapper {
+  @apply flex overflow-x-auto min-w-0;
+}
+
+/* Обёртка для элементов */
+.itemsContainer {
+  @apply flex gap-2 min-w-max;
+}
+
+/* Скрытие скроллбара */
+.scrollbarHide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Контейнер одного тега */
+.languageTagContainer {
+  @apply inline-flex items-center rounded-[20px] px-3 py-[4px] text-dynamicLite text-textMuted;
+  max-width: 115px;
+  min-width: 115px;
+  flex-shrink: 0;
+}
+
+/* Текст внутри тега */
+.languageTagText {
+  @apply truncate max-w-[80px];
+}
+
+/* Кнопка удаления */
+.deleteTagButton {
+  @apply ml-2 cursor-pointer text-textMuted hover:text-textPrimary;
+  flex-shrink: 0;
+  padding: 0 2px;
+}
+
+/* Одиночный тег (если items не массив) */
+.languageTag {
+  @apply inline-flex justify-center items-center border rounded-[20px] px-5 py-[2px] text-dynamicLite text-textMuted;
+  align-self: flex-start;
+  max-width: 115px;
+  min-width: 115px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex-shrink: 0;
+  display: block;
+  text-align: center;
+}

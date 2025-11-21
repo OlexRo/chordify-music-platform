@@ -1,0 +1,37 @@
+:root {
+  /* Базовые цвета */
+  --color-primary-accent: #8C6AB7;
+  --color-neutral-black: #000000;
+  --color-neutral-white: #FFFFFF;
+
+  /* Цвета текста */
+  --color-text-primary: var(--color-neutral-black);
+  --color-text-secondary: rgba(0, 0, 0, 0.69);
+  --color-text-inverted: var(--color-neutral-white);
+  --color-text-muted: #CECDCD;
+
+  /* Цвета поверхности */
+  --color-surface-primary: #342F39;
+  --color-surface-dark: #1C1C1E;
+  --color-surface-dimmed: #2C2C2E;
+
+  /* Интерактивные элементы */
+  --color-button-primary: #3F3F3F;
+  --color-button-accent: var(--color-primary-accent);
+  --color-button-accent-hover: rgba(140, 106, 183, 0.4);
+  --color-button-active: #FF0000;
+}
+
+[data-theme='dark'] {
+  --color-text-primary: var(--color-neutral-white);
+  --color-text-inverted: var(--color-neutral-black);
+  --color-surface-primary: #342F39;
+}
+
+[data-theme='light'] {
+  --color-text-primary: var(--color-neutral-black);
+  --color-text-inverted: var(--color-neutral-white);
+  --color-primary-accent: #6A5ACD;
+  --color-button-accent-hover: rgba(106, 90, 205, 0.4);
+  --color-surface-primary: var(--color-neutral-black);
+}

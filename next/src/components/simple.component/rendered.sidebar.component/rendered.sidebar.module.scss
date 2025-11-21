@@ -1,0 +1,60 @@
+/* Основные стили для ссылок в Sidebar */
+.sidebarLink {
+  @apply relative flex items-center justify-center rounded-lg
+}
+
+/* Стили для активной ссылки */
+.sidebarActiveLink {
+  @apply text-primaryAccent
+}
+
+/* Стили для неактивной ссылки */
+.sidebarInactiveLink {
+  @apply text-neutralWhite
+}
+
+/* Основные стили для контента ссылки */
+.sidebarLinkContent {
+  @apply relative flex items-center rounded-lg
+}
+
+/* Стили для контента ссылки в свернутом состоянии */
+.sidebarLinkCollapsed {
+  @apply w-[50px] h-[50px] justify-center
+}
+
+/* Стили для контента ссылки в развернутом состоянии */
+.sidebarLinkExpanded {
+  @apply p-2 w-[170px] gap-4
+}
+
+/* Основные стили для иконок в ссылках */
+.sidebarSizeIcon {
+  @apply h-6 w-6
+}
+
+/* Стили для активной иконки */
+.sidebarSizeIconActive {
+  @apply text-primaryAccent
+}
+
+/* Стили для неактивной иконки */
+.sidebarSizeIconNoneActive {
+  @apply text-neutralWhite
+}
+
+/* Основные стили для текста ссылки */
+.sidebarLinkText {
+  @apply relative overflow-hidden whitespace-nowrap
+  transition-all duration-500 ease-in-out
+}
+
+/* Стили для текста ссылки в свернутом состоянии */
+.sidebarTextCollapsed {
+  @apply opacity-0 max-w-0
+}
+
+/* Стили для текста ссылки в развернутом состоянии */
+.sidebarTextExpanded {
+  @apply opacity-100 max-w-full
+}

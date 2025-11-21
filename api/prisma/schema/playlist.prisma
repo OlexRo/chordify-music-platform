@@ -1,0 +1,18 @@
+model Playlist {
+  id                  Int            @id @default(autoincrement())
+  titlePlaylist       String         @db.VarChar(100)
+  descriptionPlaylist String?        @db.Text
+  statusPlaylist      PlaylistStatus @default(public)
+  createdAt           DateTime       @default(now())
+  updatedAt           DateTime       @default(now()) @updatedAt
+  userId              Int
+  User                User           @relation("PlaylistUser", fields: [userId], references: [id], onDelete: Cascade)
+  PlaylistSong        PlaylistSong[]
+}
+
+enum PlaylistStatus {
+  public
+  private
+  fromSinger
+  fromAdmin
+}

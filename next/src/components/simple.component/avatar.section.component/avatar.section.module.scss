@@ -1,0 +1,50 @@
+/* Основной контейнер блока аватара */
+.avatarBlockContainer {
+  @apply flex items-center justify-end transition-all duration-500 
+  ease-in-out cursor-pointer z-10;
+}
+
+/* Стили для свернутого состояния блока аватара (активное) */
+.avatarBlockContainerCollapsedActive {
+  @apply gap-0;
+}
+
+/* Стили для свернутого состояния блока аватара (неактивное) */
+.avatarBlockContainerCollapsedNone {
+  @apply gap-4 flex justify-start items-center;
+}
+
+/* Стили для изображения аватара */
+.avatarImage {
+  @apply h-[40px] w-[40px] border border-primaryAccent rounded-full bg-neutralWhite;
+}
+
+/* Стили для изображения аватара по умолчанию */
+.avatarImageDefault {
+  @apply border border-primaryAccent rounded-full bg-neutralWhite;
+}
+
+/* Стили для скрытого имени в свернутом состоянии */
+.nameCollapsed {
+  @apply hidden max-w-0;
+}
+
+
+/* Стили для видимого имени в развернутом состоянии */
+.nameVisible {
+  @apply block;
+  max-width: 120px;
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nameVisible2 {
+  @apply text-dynamicLite text-textMuted;
+  max-width: 120px;
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

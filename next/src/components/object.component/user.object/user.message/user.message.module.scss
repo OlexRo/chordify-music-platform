@@ -1,0 +1,39 @@
+.container {
+  @apply flex flex-col justify-center items-center h-[100px] w-full rounded-[10px] p-[20px] bg-surfaceDimmed;
+}
+
+.userInfo {
+  @apply w-full flex gap-5 border-b pb-[7px] mb-[7px] cursor-pointer;
+}
+
+.avatar {
+  @apply w-[40px] h-[40px] rounded-full object-cover;
+}
+
+.userDetails {
+  @apply flex flex-col;
+}
+
+.userName {
+  @apply text-dynamicBase;
+}
+
+.userRole {
+  @apply text-dynamicLite text-[#88D99F];
+}
+
+.date {
+  @apply w-full text-dynamicLite;
+}
+
+.modalTitle {
+  @apply text-center text-dynamicMediumTitle mb-[20px];
+}
+
+.message {
+  @apply leading-[30px];
+}
+
+.modalDate {
+  @apply text-dynamicLite text-textMuted mt-[20px] text-end;
+}

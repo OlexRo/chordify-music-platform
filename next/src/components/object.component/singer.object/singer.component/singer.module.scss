@@ -1,0 +1,64 @@
+/* Основной контейнер для исполнителя */
+.singerContainer {
+  @apply h-auto flex flex-col items-center;
+}
+
+/* Контейнер для изображения исполнителя */
+.singerImageContainer {
+  @apply relative flex justify-center items-center gap-5 rounded-full border border-primaryAccent transition-all duration-500 ease-in-out;
+}
+
+/* Оверлей для изображения */
+.singerImageOverlay {
+  @apply absolute inset-0 bg-black rounded-full transition-opacity duration-300;
+}
+
+/* Оверлей при наведении */
+.singerImageOverlayHovered {
+  @apply opacity-80;
+}
+
+/* Оверлей без наведения */
+.singerImageOverlayNotHovered {
+  @apply opacity-0;
+}
+
+/* Контейнер для иконок */
+.singerIconsContainer {
+  @apply absolute flex gap-3 transition-opacity duration-300 z-10;
+}
+
+/* Контейнер иконок при наведении */
+.singerIconsContainerHovered {
+  @apply opacity-100;
+}
+
+/* Контейнер иконок без наведения */
+.singerIconsContainerNotHovered {
+  @apply opacity-0;
+}
+
+/* Общие стили для иконок */
+.singerIcon {
+  @apply h-[45px] w-[45px] flex justify-center items-center rounded-full transition-all duration-500 ease-in-out cursor-pointer hover:scale-105;
+}
+
+/* Стиль для серых иконок */
+.singerIconGray {
+  @apply bg-surfaceDimmed;
+}
+
+/* Стиль для белых иконок */
+.singerIconWhite {
+  @apply bg-neutralWhite;
+}
+
+/* Имя исполнителя */
+.singerName {
+  @apply mt-[20px] text-dynamicMediumTitle text-center;
+}
+
+/* Количество подписчиков */
+.singerSubscribers {
+  @apply mt-[10px] text-textMuted text-dynamicLite;
+}

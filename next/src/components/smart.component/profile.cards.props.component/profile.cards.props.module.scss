@@ -1,0 +1,38 @@
+/* Основной контейнер карточек */
+.cardsContainer {
+  @apply w-full xl:w-[48%] grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-9 order-3 xl:order-2;
+}
+
+/* Стиль отдельной карточки */
+.cardItem {
+  @apply relative h-[130px] rounded-[10px] bg-surfaceDimmed flex items-center p-[20px];
+}
+
+/* Круг в правом верхнем углу */
+.cardCircle {
+  @apply absolute top-3 right-3 w-[70px] h-[70px] flex justify-center items-center rounded-full bg-buttonPrimary text-white text-sm shadow-md;
+}
+
+.imageProfileCard{
+  @apply w-[33px] h-[33px];
+}
+
+/* Основной контент карточки */
+.cardContent {
+  @apply flex flex-col;
+}
+
+/* Стиль счетчика */
+.cardCount {
+  @apply text-[25px] mb-[5px];
+}
+
+/* Стиль заголовка */
+.cardTitle {
+  @apply mb-[15px] text-dynamicBase;
+}
+
+/* Стиль описания */
+.cardDescription {
+  @apply text-dynamicLite;
+}

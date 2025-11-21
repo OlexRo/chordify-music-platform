@@ -1,0 +1,19 @@
+/* Основные стили для кнопки */
+.button {
+  @apply w-auto h-[45px] px-[15px] flex justify-center items-center gap-2 
+  bg-buttonAccentHover rounded-[5px] transition-all duration-500 ease-in-out hover:scale-105 text-dynamicBase;
+  /* Если нужно, можно добавить явное определение */
+  &.w-full {
+    width: 100%;
+  }
+}
+
+/* Альтернативные стили для кнопки */
+.button2 {
+  @apply w-auto h-[45px] px-[15px] flex justify-center items-center gap-2 
+  bg-none border rounded-[5px] transition-all duration-500 ease-in-out hover:scale-105 text-dynamicBase;
+  /* Если нужно, можно добавить явное определение */
+  &.w-full {
+    width: 100%;
+  }
+}

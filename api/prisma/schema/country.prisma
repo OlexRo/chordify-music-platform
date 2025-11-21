@@ -1,0 +1,10 @@
+model Country {
+  id                 Int             @id @default(autoincrement())
+  titleCountry       String          @unique @db.VarChar(100)
+  codeCountry        String          @unique @db.Char(2)
+  descriptionCountry String          @db.Text
+  photoPath          String          @db.VarChar(255)
+  createdAt          DateTime        @default(now())
+  updatedAt          DateTime        @default(now()) @updatedAt
+  SingerCountry      SingerCountry[] @relation("SingerCountry")
+}

@@ -1,0 +1,108 @@
+/* Основной контейнер */
+.container {
+	@apply relative;
+}
+
+/* Основной блок формы */
+.form {
+	@apply bg-surfaceDark rounded-xl p-6;
+}
+
+/* Заголовок формы */
+.title {
+	@apply text-2xl font-bold text-center mb-[40px];
+}
+
+/* Контейнер для полей формы */
+.inputsColumn {
+	@apply grid gap-6;
+}
+
+/* Контейнер для полной ширины */
+.fullWidthSection {
+	@apply grid gap-6 mt-6;
+}
+
+.label {
+	@apply text-dynamicLite text-textMuted;
+}
+
+.dropdown {
+	@apply w-full mb-[30px];
+}
+
+.errorMessage {
+	@apply text-red-500 mt-[10px] text-sm;
+}
+
+/* Обертка для поля ввода */
+.inputWrapper {
+	@apply space-y-2;
+}
+
+/* Стили для выпадающего списка */
+.selectLabel {
+	@apply text-dynamicLite text-neutralWhite opacity-70;
+}
+
+.selectInput {
+	@apply w-full bg-transparent border-b py-2 text-textMuted outline-none;
+	&:focus {
+		@apply border-primaryAccent;
+	}
+	option {
+		@apply bg-surfaceDark;
+	}
+}
+
+/* Стили для textarea */
+.textareaLabel {
+	@apply relative w-full block mt-[30px];
+}
+
+.textareaPlaceholder {
+	@apply absolute left-0 -top-6 text-dynamicLite text-neutralWhite opacity-70;
+}
+
+.textarea {
+	@apply w-full bg-transparent border-b py-1 text-textMuted outline-none resize-none;
+	min-height: 100px;
+	&:focus {
+		@apply border-primaryAccent;
+		& + .textareaPlaceholder {
+			@apply text-primaryAccent opacity-100;
+		}
+	}
+}
+
+/* Стили для кнопки отправки */
+.submitButton {
+	@apply w-full mt-6;
+}
+
+/* Сообщение об ошибке */
+.errorMessage {
+	@apply text-red-500 mt-[10px] text-sm;
+}
+
+/* Стили для файловых инпутов (если будут добавлены) */
+.fileLabel {
+	@apply cursor-pointer;
+}
+
+.hiddenFileInput {
+	@apply opacity-0 absolute w-0 h-0;
+}
+
+.fileCustomInput {
+	@apply flex items-center gap-2 w-full border-b py-1 text-textMuted;
+	@apply hover:text-primaryAccent transition-colors;
+}
+
+.fileAdded {
+	@apply flex items-center gap-2 mt-2 text-green-500 text-dynamicLite;
+}
+
+.checkIcon {
+	@apply text-dynamicLite;
+}

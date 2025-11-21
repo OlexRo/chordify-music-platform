@@ -1,0 +1,39 @@
+.container {
+  @apply flex items-center justify-between w-full gap-5;
+}
+
+.userInfo {
+  @apply flex justify-between items-center gap-10;
+}
+
+.index {
+  @apply text-base hidden md:flex;
+}
+
+.avatar {
+  @apply w-[50px] h-[50px] rounded-full object-cover;
+}
+
+.userName {
+  @apply text-dynamicBase w-full max-w-[130px] truncate overflow-hidden whitespace-nowrap hidden sm:block;
+}
+
+.banStatus {
+  @apply text-dynamicLite hidden sm:flex text-center w-[90px];
+}
+
+.blockButton {
+  @apply p-1 hover:bg-gray-100 rounded-full transition-colors;
+}
+
+.lockIcon {
+  @apply h-5 w-5;
+}
+
+.lockClosed {
+  @apply text-red-500;
+}
+
+.lockOpen {
+  @apply text-green-500;
+}

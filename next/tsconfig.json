@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "src/app/pages/(collection)/profile.page/profile.singer.page/page.jsx", "src/app/pages/(collection)/history.page/page.jsx", "src/app/pages/(collection)/genre.page/page.jsx", "src/app/pages/(collection)/genre.page/[id]/page.jsx", "src/app/pages/(collection)/album.page/[id]/page.jsx", "src/app/pages/(collection)/search.page/page.jsx", "src/app/pages/(collection)/singer.page/page.jsx", "src/app/pages/(collection)/collection.page/page.jsx", "src/app/pages/(collection)/singer.page/[id]/page.jsx", "src/app/pages/auth/google.jsx", "src/app/pages/auth/yandex/callback.jsx"],
+  "exclude": ["node_modules"]
+}

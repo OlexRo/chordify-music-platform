@@ -1,0 +1,25 @@
+model Song {
+  id            Int                @id @default(autoincrement())
+  titleSong     String             @db.VarChar(100)
+  isSingle      Boolean            @default(false)
+  isMat         Boolean            @default(false)
+  statusSong    Boolean            @default(false)
+  photoPath     String?            @db.VarChar(255)
+  songPath      String?            @db.VarChar(255)
+  fileExtension String?            @db.VarChar(10)
+  releaseDate   DateTime
+  createdAt     DateTime           @default(now())
+  updatedAt     DateTime           @default(now()) @updatedAt
+  singerId      Int
+  Singer        Singer             @relation("SingerSong", fields: [singerId], references: [id], onDelete: Cascade)
+  albumId       Int?
+  Album         Album?             @relation("AlbumSong", fields: [albumId], references: [id], onDelete: Cascade)
+  genreId       Int
+  Genre         Genre              @relation("Genreong", fields: [genreId], references: [id], onDelete: Cascade)
+  LikeSong      LikeSong[]         @relation("LikeSong")
+  DislikeSong   DislikeSong[]      @relation("DislikeSong")
+  History       History[]          @relation("HistoryeSong")
+  Download      Download[]         @relation("DownloadSong")
+  PlaylistSong  PlaylistSong[]
+  Collaborators SongCollaborator[]
+}

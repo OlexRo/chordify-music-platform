@@ -1,0 +1,27 @@
+.singerContainer {
+  @apply w-full flex flex-col items-center bg-neutralBlack;
+  position: relative;
+  overflow: hidden;
+}
+
+.singerFon {
+  @apply h-[500px] w-full lg:h-[400px];
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  &::before {
+    @apply absolute top-0 left-0 right-0 bottom-0;
+    content: '';
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(10px);
+    z-index: 1;
+  }
+}
+
+.singerContent {
+  @apply w-full pt-[50px] px-[20px] rounded-tr-[30px] rounded-tl-[30px] bg-surfaceDark lg:px-[100px];
+  @apply relative;
+  z-index: 2;
+  margin-top: -100px;
+}

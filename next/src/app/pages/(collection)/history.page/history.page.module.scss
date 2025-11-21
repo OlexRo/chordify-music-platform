@@ -1,0 +1,55 @@
+/* Основные стили для страницы истории */
+.historySection {
+  @apply p-4;
+}
+
+/* Стили для поискового инпута */
+.searchInput {
+  @apply w-full;
+}
+
+/* Стили для блока якорных ссылок */
+.dateLinksContainer {
+  @apply flex gap-4 mt-5 overflow-x-auto whitespace-nowrap;
+  /* Стили для отдельных якорных ссылок */
+  .dateLink {
+    @apply py-1 bg-surfaceDark text-sm px-2 cursor-pointer rounded-[7px];
+    &.active {
+      @apply border border-primaryAccent;
+    }
+  }
+}
+
+/* Стили для контейнера истории */
+.historyContainer {
+  @apply w-full mt-[25px] flex flex-col;
+}
+
+/* Стили для заголовка даты */
+.dateHeader {
+  @apply mb-4;
+}
+
+/* Стили для списка песен */
+.songList {
+  @apply flex flex-col w-full;
+  .songItem {
+    @apply mb-[20px];
+  }
+}
+
+/* Стили для сообщений о состоянии */
+.statusMessage {
+  @apply p-4;
+}
+
+/* Мобильная адаптация */
+@media (max-width: 640px) {
+  .historySection {
+    padding: 1rem;
+  }
+  .dateLinksContainer {
+    gap: 0.5rem;
+    padding: 0.5rem 0;
+  }
+}

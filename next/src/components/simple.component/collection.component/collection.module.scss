@@ -1,0 +1,29 @@
+/* Основные стили для контейнера коллекции */
+.container {
+  @apply h-[80px] flex rounded-[10px] bg-surfaceDimmed shadow-lg;
+}
+
+/* Стили для контейнера иконки */
+.iconContainer {
+  @apply h-[80px] w-[80px] flex justify-center items-center 
+  bg-buttonPrimary rounded-tl-[10px] rounded-bl-[10px];
+}
+
+/* Стили для контейнера контента */
+.contentContainer {
+  @apply w-full flex flex-col justify-center ml-[20px];
+}
+
+.icon {
+  @apply w-[30px] h-[30px] 
+}
+
+/* Стили для заголовка коллекции */
+.title {
+  @apply text-dynamicBase;
+}
+
+/* Стили для описания коллекции */
+.description {
+  @apply text-textMuted text-dynamicLite;
+}

@@ -1,0 +1,9 @@
+/* Стили для кнопки воспроизведения/паузы */
+.musicBarPlayPauseButton {
+  @apply w-[30px] h-[30px] mx-[20px] flex justify-center items-center text-neutralWhite bg-primaryAccent rounded-full;
+}
+
+/* Стили для иконки кнопки воспроизведения/паузы */
+.iconPlayPause {
+  @apply h-[20px] w-[20px];
+}

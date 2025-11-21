@@ -1,0 +1,9 @@
+model PlaylistSong {
+  id         Int      @id @default(autoincrement())
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @default(now()) @updatedAt
+  songId     Int
+  playlistId Int
+  Playlist   Playlist @relation(fields: [playlistId], references: [id], onDelete: Cascade)
+  Song       Song     @relation(fields: [songId], references: [id], onDelete: Cascade)
+}

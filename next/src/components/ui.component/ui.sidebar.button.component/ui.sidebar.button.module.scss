@@ -1,0 +1,6 @@
+/* Стили для кнопки свертывания/развертывания Sidebar */
+.sidebarButtonCollapseExpand {
+  @apply absolute top-[52px] right-[-7px] flex justify-center 
+  items-center w-[18px] h-[18px] rounded-full bg-primaryAccent
+  transition-transform duration-300 z-10;
+}

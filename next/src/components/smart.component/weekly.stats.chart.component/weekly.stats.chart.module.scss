@@ -1,0 +1,41 @@
+/* Основные стили контейнера */
+.container {
+  @apply w-full h-full pr-[20px] pt-[30px] pb-[120px];
+}
+
+/* Стили для состояния загрузки */
+.loading {
+  @apply text-center py-10;
+}
+
+/* Стили для карточки статистики */
+.statCard {
+  @apply flex justify-center items-center gap-3;
+}
+
+.statCardTitle {
+  @apply text-dynamicLite;
+}
+
+.statCardIndicator {
+  @apply w-3 h-3 rounded-full mr-2;
+}
+
+/* Стили для заголовка и легенды */
+.header {
+  @apply flex justify-between items-center mb-[60px] lg:mb-[50px];
+}
+
+.legend {
+  @apply flex flex-wrap space-x-1;
+}
+
+/* Стили для графика */
+.chartContainer {
+  @apply h-full w-full;
+}
+
+/* График статистики */
+.statsChart {
+  @apply w-full xl:w-[70%] h-[500px] xl:h-[490px] mt-5 xl:mt-[35px] rounded-[10px] bg-surfaceDimmed;
+}

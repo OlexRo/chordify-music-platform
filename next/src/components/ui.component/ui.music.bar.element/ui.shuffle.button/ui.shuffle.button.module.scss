@@ -1,0 +1,9 @@
+/* Стили для кнопок управления */
+.musicBarControlButton {
+  @apply text-textMuted;
+}
+
+/* Стили для кнопки случайного воспроизведения */
+.iconShuffleButton {
+  @apply h-[20px] w-[20px];
+}

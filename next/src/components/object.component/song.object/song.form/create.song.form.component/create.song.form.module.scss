@@ -1,0 +1,162 @@
+/* Основной контейнер */
+.container {
+  @apply relative;
+}
+
+/* Основной блок формы */
+.form {
+  @apply bg-surfaceDark p-6;
+}
+
+/* Заголовок формы */
+.title {
+  @apply text-2xl font-bold text-center mb-[40px];
+}
+
+/* Контейнер-сетка */
+.gridContainer {
+  @apply grid;
+}
+
+/* Обертка для отдельного поля ввода */
+.inputWrapper {
+  @apply space-y-2;
+}
+
+/* Метка для dropdown */
+.dropdownLabel {
+  @apply text-dynamicLite text-neutralWhite opacity-70;
+}
+
+.label {
+  @apply text-dynamicLite text-textMuted;
+}
+
+/* Стили для dropdown */
+.dropdown {
+  @apply w-full mb-[30px];
+}
+
+/* Отключенный dropdown */
+.disabled {
+  @apply opacity-50 cursor-not-allowed;
+}
+
+/* Группа чекбоксов */
+.checkboxGroup {
+  @apply flex gap-6 mt-[35] mb-[30px];
+}
+
+/* Контейнер для чекбокса */
+.checkboxContainer {
+  @apply flex items-center;
+}
+
+/* Метка чекбокса */
+.checkboxLabel {
+  @apply flex items-center cursor-pointer;
+}
+
+/* Скрытый input чекбокса */
+.checkboxInput {
+  @apply opacity-0 absolute;
+}
+
+/* Кастомная обертка чекбокса */
+.checkboxCustom {
+  @apply relative pl-8;
+  &:before {
+    @apply content-[''] absolute left-0 top-0 w-5 h-5 border rounded;
+    @apply border-textMuted;
+  }
+  &:after {
+    @apply content-[''] absolute left-[7px] top-[3px] w-[6px] h-[10px];
+    @apply border-r-2 border-b-2 border-primaryAccent;
+    @apply opacity-0 rotate-45 transition-all; 
+  }
+}
+
+/* Когда чекбокс отмечен — показываем галочку */
+.checkboxInput:checked + .checkboxCustom:after {
+  @apply opacity-100;
+}
+
+/* Метка для поля даты */
+.dateLabel {
+  @apply flex flex-col w-full mt-[30px]; 
+}
+
+/* Текст метки для даты */
+.dateLabelText {
+  @apply text-dynamicLite text-neutralWhite opacity-70;
+}
+
+/* Метка для загрузки файла */
+.fileLabel {
+  @apply cursor-pointer;
+}
+
+/* Скрытый input для загрузки файла */
+.hiddenFileInput {
+  @apply opacity-0 absolute w-0 h-0;
+  .input {
+    @apply opacity-0 w-0 h-0;
+  }
+}
+
+/* Кастомный input отображения выбранного файла */
+.fileCustomInput {
+  @apply flex items-center gap-2 w-full border-b py-1 text-textMuted;
+  @apply hover:text-primaryAccent transition-colors;
+  max-width: 380px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  display: inline-block;
+}
+
+/* Иконка загрузки файла */
+.uploadIcon {
+  @apply text-[14px];
+}
+
+/* Отображение информации о добавленном файле */
+.fileAdded {
+  @apply flex items-center gap-2 mt-2 text-green-500 text-dynamicLite;
+}
+
+/* Иконка галочки */
+.checkIcon {
+  @apply text-dynamicLite;
+}
+
+/* Кнопка отправки формы */
+.submitButton {
+  @apply w-full mt-6;
+}
+
+/* Сообщение об ошибке */
+.errorMessage {
+  @apply text-red-500 mt-[10px] text-sm;
+}
+
+/* Add to your CSS module */
+.multiselect {
+  @apply relative w-full;
+}
+
+.multiselectToggle {
+  @apply border-b border-textMuted py-2 px-3 cursor-pointer flex justify-between items-center;
+}
+
+.multiselectDropdown {
+  @apply absolute z-10 w-full mt-1 bg-surfaceDark border border-textMuted rounded shadow-lg max-h-60 overflow-auto;
+}
+
+.multiselectOption {
+  @apply px-3 py-2 cursor-pointer;
+}
+
+.multiselectOptionSelected {
+  @apply bg-primaryAccent bg-opacity-20;
+}

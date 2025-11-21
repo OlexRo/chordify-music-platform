@@ -1,0 +1,34 @@
+/* Карточка жанра */
+.genreCard {
+  @apply flex-grow flex items-center bg-surfaceDimmed rounded-[10px] box-border h-[100px] px-[20px] cursor-pointer transition-all duration-500 ease-in-out hover:scale-[1.01]; 
+}
+
+@media (max-width: 768px) {
+  /* На мобильных устройствах уменьшаем расстояние между элементами сетки */
+  .trendsGrid {
+    @apply gap-2;
+  }
+  /* На мобильных устройствах уменьшаем ширину, высоту и отступы карточки */
+  .genreCard {
+    @apply w-[380px] h-[80px] px-[10px]; 
+  }
+}
+
+/* Контейнер с информацией о жанре */
+.genreInfo {
+  @apply ml-[20px];
+}
+
+.genreImage {
+  @apply w-[50px] h-[50px];
+}
+
+/* Название жанра */
+.genreName {
+  @apply text-dynamicBase;
+}
+
+/* Количество песен */
+.genreSongCount {
+  @apply text-dynamicLite text-textMuted;
+}

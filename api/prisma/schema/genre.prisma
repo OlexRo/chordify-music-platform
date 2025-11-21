@@ -1,0 +1,11 @@
+model Genre {
+  id               Int      @id @default(autoincrement())
+  titleGenre       String   @db.VarChar(100)
+  descriptionGenre String?  @db.Text
+  photoPath        String?  @db.VarChar(255)
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @default(now()) @updatedAt
+  userId           Int
+  User             User     @relation("GenreUser", fields: [userId], references: [id], onDelete: Cascade)
+  Song             Song[]   @relation("Genreong")
+}

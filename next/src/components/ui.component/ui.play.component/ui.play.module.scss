@@ -1,0 +1,109 @@
+/* Основные стили для контейнера кнопок */
+.buttonContainer {
+  @apply flex flex-col items-center px-[20px] lg:px-[100px]; 
+}
+
+/* Стили для кнопки воспроизведения */
+.playButtonSectionComponent {
+  @apply w-[75px] h-[75px] mt-[70px] flex justify-center items-center rounded-full bg-neutralWhite transition-all duration-500 ease-in-out hover:scale-105;
+}
+
+/* Стили для иконки внутри кнопки воспроизведения */
+.iconPlayButtonSectionComponent {
+  @apply text-textPrimary h-[45px] w-[45px];
+}
+
+/* Стили для заголовка секции */
+.titlePlayButtonSectionComponent {
+  @apply mt-[30px] text-dynamicTitle text-center;
+}
+
+/* Стили для описания секции */
+.descriptionPlayButtonSectionComponent {
+  @apply max-w-[500px] my-[30px] text-center leading-[30px] text-dynamicBase;
+}
+
+/* Стили для иконки внутри кнопки */
+.buttonIcon {
+  @apply text-neutralWhite h-[20px] w-[20px];
+}
+
+/* Стили для блока с действиями */
+.clickAction {
+  @apply w-full max-w-[500px] mt-[60px] mb-[30px] text-center flex justify-between items-center text-dynamicBase;
+}
+
+/* Стили для иконок внутри блока действий */
+.iconsClickAction {
+  @apply h-[35px] w-[35px] cursor-pointer;
+}
+
+/* Стили для текста с анимацией */
+.textTransition {
+  @apply inline-block min-w-[200px] text-center;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.fadeOut {
+  @apply opacity-0;
+}
+
+.fadeIn {
+  @apply opacity-100;
+}
+
+.drawerHeader {
+  @apply flex justify-end;
+}
+
+.closeButton {
+  @apply rounded-full hover:bg-gray-700 transition-colors;
+  padding: clamp(0.25rem, 1vw, 0.5rem);
+}
+
+.closeIcon {
+  @apply text-white;
+  width: clamp(1rem, 4vw, 1.25rem);
+  height: clamp(1rem, 4vw, 1.25rem);
+}
+
+.filterTitle {
+  @apply font-semibold;
+  font-size: clamp(1rem, 4vw, 1.25rem);
+  margin-bottom: clamp(1rem, 4vw, 1.5rem);
+}
+
+.filterGroup {
+  margin-bottom: clamp(1rem, 3vw, 1.5rem);
+}
+
+.filterLabel {
+  @apply block font-medium;
+  font-size: clamp(0.75rem, 3vw, 0.875rem);
+  margin-bottom: clamp(0.5rem, 2vw, 0.75rem);
+}
+
+.filterButtons {
+  @apply flex;
+  gap: clamp(0.5rem, 2vw, 0.75rem);
+  margin-top: clamp(1.5rem, 5vw, 2rem);
+}
+
+.primaryButton, .secondaryButton {
+  font-size: clamp(0.75rem, 3vw, 0.875rem);
+  padding: clamp(0.5rem, 2vw, 0.625rem) clamp(0.75rem, 3vw, 1rem);
+}
+
+/* Новые стили для фиксированных кнопок внизу */
+.drawerContent {
+  @apply flex flex-col;
+  height: calc(100vh - 60px); /* Высота минус заголовок */
+}
+
+.scrollableContent {
+  @apply flex-grow overflow-y-auto;
+}
+
+.fixedButtons {
+  @apply w-full flex justify-center items-center sticky bottom-0 z-10;
+}

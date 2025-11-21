@@ -1,0 +1,9 @@
+model SingerAward {
+  id        Int      @id @default(autoincrement())
+  createdAt DateTime @default(now())
+  updatedAt DateTime @default(now()) @updatedAt
+  awardId   Int      @unique
+  Award     Award    @relation("SingerAward", fields: [awardId], references: [id], onDelete: Cascade)
+  singerId  Int
+  Singer    Singer   @relation("SingerAward", fields: [singerId], references: [id], onDelete: Cascade)
+}

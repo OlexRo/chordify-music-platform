@@ -1,0 +1,32 @@
+/* Стили для ссылок в адаптированном контейнере */
+.sidebarAdaptedLink {
+  @apply flex items-center justify-center 
+  w-[50px] 
+  rounded-lg 
+  transition-all duration-500 ease-in-out;
+}
+
+/* Стили для активной ссылки */
+.sidebarAdaptedActiveLink {
+  @apply text-primaryAccent;
+}
+
+/* Стили для неактивной ссылки */
+.sidebarAdaptedInactiveLink {
+  @apply text-neutralWhite;
+}
+
+/* Основные стили для иконок в адаптированном контейнере */
+.sidebarAdaptedSizeIcon {
+  @apply h-7 w-7;
+}
+
+/* Стили для активной иконки */
+.sidebarAdaptedSizeIconActive {
+  @apply text-primaryAccent;
+}
+
+/* Стили для неактивной иконки */
+.sidebarAdaptedSizeIconNoneActive {
+  @apply text-neutralWhite;
+}

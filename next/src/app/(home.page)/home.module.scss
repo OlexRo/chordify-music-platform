@@ -1,0 +1,9 @@
+/* Контейнер, который центрирует содержимое по вертикали и горизонтали */
+.homeContainer {
+  @apply w-full flex flex-col items-center pt-[50px] bg-neutralBlack;
+}
+
+/* Основной контент страницы с отступами, скругленными углами и фоном */
+.homeContent {
+  @apply w-full pt-[50px] px-[20px] rounded-tr-[30px] rounded-tl-[30px] bg-surfaceDark lg:px-[100px];
+}

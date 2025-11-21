@@ -1,0 +1,24 @@
+/* Контейнер для логотипа */
+.logoContainer {
+  @apply relative flex items-center gap-2 transition-all duration-300;
+}
+
+/* Контейнер для изображения логотипа */
+.logoImageCover {
+  @apply w-[45px] h-[45px] flex items-center justify-center transition-all duration-300;
+}
+
+/* Стиль для названия логотипа */
+.logoTitle {
+  @apply text-primaryAccent text-xl font-semibold transition-all duration-300;
+}
+
+/* Скрытый стиль для названия логотипа */
+.logoTitleHidden {
+  @apply hidden;
+}
+
+/* Стиль для отображаемого названия логотипа */
+.logoTitleBlock {
+  @apply block;
+}

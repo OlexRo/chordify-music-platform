@@ -1,0 +1,51 @@
+/* Основной контейнер плейлиста с системными элементами */
+.playlistSystemContainer {
+  @apply relative rounded-[7.2px] h-[234px] w-full;
+  overflow: hidden;
+  min-height: 144px;
+
+  /* Стили для выпадающего меню (редактирование/удаление) */
+  .dropdownMenu {
+    @apply absolute top-3 right-3 p-2;
+  }
+
+  /* Контейнер для круговых элементов фона */
+  .circlesContainer {
+    @apply ml-[-36px] mt-[-36px] w-[252px] h-[252px];
+    
+    /* Большой задний круг */
+    .backCircle {
+      @apply absolute w-[252px] h-[252px] rounded-full z-0;
+    }
+    
+    /* Меньший передний круг */
+    .frontCircle {
+      @apply absolute ml-[36px] mt-[36px] w-[153px] h-[153px] rounded-full z-0;
+    }
+  }
+
+  /* Основное содержимое плейлиста (текст + кнопка) */
+  .content {
+    @apply mt-[45px] ml-[27px] absolute inset-0 flex flex-col z-10;
+
+    /* Заголовок плейлиста */
+    .title {
+      @apply mb-[9px] text-[22.5px];
+    }
+
+    /* Описание плейлиста (адаптивный размер текста) */
+    .description {
+      @apply text-sm lg:text-base;
+    }
+
+    /* Кнопка воспроизведения плейлиста */
+    .playButton {
+      @apply absolute m-[18px] bottom-0 right-0 border w-[40.5px] h-[40.5px] bg-neutralWhite rounded-full flex items-center justify-center;
+      
+      /* Иконка play внутри кнопки */
+      .playIcon {
+        @apply text-neutralBlack h-[27px] w-[27px];
+      }
+    }
+  }
+}

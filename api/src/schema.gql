@@ -1,0 +1,566 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+type Album {
+  Singer: Singer
+  Song: [Song!]
+  createdAt: DateTime
+  descriptionAlbum: String
+  id: Int!
+  photoPath: String
+  releaseDate: DateTime!
+  singerId: Int!
+  statusAlbum: Boolean
+  titleAlbum: String!
+  updatedAt: DateTime
+}
+
+type AuthResponse {
+  accessToken: String!
+}
+
+type Award {
+  createdAt: DateTime
+  id: Int!
+  titleAward: String!
+  updatedAt: DateTime
+}
+
+type BlockedUser {
+  User: User
+  createdAt: DateTime
+  id: Int!
+  messages: [Massage!]
+  updatedAt: DateTime
+  userId: Int!
+}
+
+input ChangeUserRoleInput {
+  id: Int!
+  role: UserRole!
+}
+
+type Country {
+  codeCountry: String!
+  createdAt: DateTime
+  descriptionCountry: String!
+  id: Int!
+  photoPath: String!
+  titleCountry: String!
+  updatedAt: DateTime
+}
+
+input CreateAlbumInput {
+  descriptionAlbum: String
+  photoPath: String
+  releaseDate: DateTime!
+  statusAlbum: Boolean = false
+  titleAlbum: String!
+}
+
+input CreateAuthInput {
+  email: String!
+  password: String!
+  photoPath: String
+  role: UserRole! = user
+  userName: String
+}
+
+input CreateBlockedUserInput {
+  userId: Int!
+}
+
+input CreateDislikeSongInput {
+  songId: Int!
+  userId: Int!
+}
+
+input CreateDownloadInput {
+  songId: Int!
+  userId: Int!
+}
+
+input CreateGenreInput {
+  descriptionGenre: String
+  photoPath: String
+  titleGenre: String!
+}
+
+input CreateHistoryInput {
+  songId: Int!
+  updatedAt: DateTime!
+  userId: Int!
+}
+
+input CreateLikeAlbumInput {
+  albumId: Int!
+  userId: Int!
+}
+
+input CreateLikeSingerInput {
+  singerId: Int!
+  userId: Int!
+}
+
+input CreateLikeSongInput {
+  songId: Int!
+  userId: Int!
+}
+
+input CreatePlaylistInput {
+  descriptionPlaylist: String
+  statusPlaylist: PlaylistStatus! = private
+  titlePlaylist: String!
+  userId: Int!
+}
+
+input CreatePlaylistSongInput {
+  playlistId: Int!
+  songId: Int!
+}
+
+input CreateSingerAwardInput {
+  awardId: Int!
+  singerId: Int!
+}
+
+input CreateSingerCountryInput {
+  countryId: Int!
+  singerId: Int!
+}
+
+input CreateSingerInput {
+  biography: String
+  birthDate: DateTime!
+  careerEnd: DateTime
+  careerStart: DateTime!
+  deathDate: DateTime
+  group: String
+  nickName: String!
+  photoPath: String
+  statusSinger: Boolean = false
+}
+
+input CreateSingerLanguageInput {
+  languageId: Int!
+  singerId: Int!
+}
+
+input CreateSongInput {
+  albumId: Int
+  collaboratorIds: [Int!]
+  genreId: Int
+  isMat: Boolean = false
+  isSingle: Boolean!
+  releaseDate: DateTime
+  singerId: Int
+  songPath: String
+  statusSong: Boolean = false
+  titleSong: String
+}
+
+"""
+A date-time string at UTC, such as 2019-12-03T09:54:33Z, compliant with the date-time format.
+"""
+scalar DateTime
+
+type DislikeSong {
+  Song: Song
+  createdAt: DateTime!
+  flag: Boolean!
+  id: Int!
+  songId: Int!
+  updatedAt: DateTime!
+  userId: Int!
+}
+
+type Download {
+  Song: Song
+  createdAt: DateTime!
+  flag: Boolean!
+  id: Int!
+  songId: Int!
+  updatedAt: DateTime!
+  userId: Int!
+}
+
+type Genre {
+  Song: [Song!]
+  createdAt: DateTime
+  descriptionGenre: String
+  id: Int!
+  photoPath: String
+  titleGenre: String!
+  updatedAt: DateTime
+  userId: Int!
+}
+
+type History {
+  Song: Song
+  createdAt: DateTime!
+  flag: Boolean!
+  id: Int!
+  songId: Int!
+  updatedAt: DateTime!
+  userId: Int!
+}
+
+type Language {
+  SingerLanguage: [SingerLanguage!]
+  createdAt: DateTime
+  id: Int!
+  titleLanguage: String
+  updatedAt: DateTime
+}
+
+type LikeAlbum {
+  Album: Album
+  albumId: Int!
+  createdAt: DateTime
+  flag: Boolean!
+  id: Int!
+  updatedAt: DateTime
+  userId: Int!
+}
+
+type LikeSinger {
+  Singer: Singer
+  createdAt: DateTime
+  flag: Boolean!
+  id: Int!
+  singerId: Int!
+  updatedAt: DateTime
+  userId: Int!
+}
+
+type LikeSong {
+  Song: Song
+  createdAt: DateTime!
+  flag: Boolean!
+  id: Int!
+  songId: Int!
+  updatedAt: DateTime!
+  userId: Int!
+}
+
+input LoginUserInput {
+  email: String!
+  password: String!
+}
+
+type Massage {
+  User: User
+  blockedUser: BlockedUser
+  blockedUserId: Int
+  createdAt: DateTime!
+  id: Int!
+  statusMassage: String!
+  textMassage: String!
+  updatedAt: DateTime!
+  userId: Int!
+}
+
+type Mutation {
+  addCollaborator(singerId: Int!, songId: Int!): Song!
+  changeUserRole(changeUserRoleInput: ChangeUserRoleInput!): User!
+  createAlbum(createAlbumInput: CreateAlbumInput!, file: Upload, singerId: Int!): Album!
+  createAlbumStatus(albumId: Int!): Album!
+  createBlockedUser(createBlockedUserInput: CreateBlockedUserInput!): BlockedUser!
+  createDislikeSong(createDislikeSongInput: CreateDislikeSongInput!): DislikeSong!
+  createDownload(createDownloadInput: CreateDownloadInput!): Download!
+  createGenre(createGenreInput: CreateGenreInput!, file: Upload, userId: Int!): Genre!
+  createHistory(createHistoryInput: CreateHistoryInput!): History!
+  createLikeAlbum(createLikeAlbumInput: CreateLikeAlbumInput!): LikeAlbum!
+  createLikeSinger(createLikeSingerInput: CreateLikeSingerInput!): LikeSinger!
+  createLikeSong(createLikeSongInput: CreateLikeSongInput!): LikeSong!
+  createMessageByBlockedUser(textMassage: String!, userId: Int!): Massage!
+  createPlaylist(createPlaylistInput: CreatePlaylistInput!, userId: Float!): Playlist!
+  createPlaylistSong(createPlaylistSongInput: CreatePlaylistSongInput!): PlaylistSong!
+  createSinger(createSingerInput: CreateSingerInput!, file: Upload, userId: Int!): Singer!
+  createSingerAward(createSingerAwardServiceInput: CreateSingerAwardInput!): SingerAward!
+  createSingerCountry(createSingerCountryInput: CreateSingerCountryInput!): SingerCountry!
+  createSingerLanguage(createSingerLanguageInput: CreateSingerLanguageInput!): SingerLanguage!
+  createSingerStatus(singerId: Int!): Singer!
+  createSong(albumId: Int, collaboratorIds: [Int!], createSongInput: CreateSongInput!, file: Upload, genreId: Int!, singerId: Int!): Song!
+  createSongStatus(songId: Int!): Song!
+  deleteAlbum(albumId: Int!): Album!
+  deleteBlockedUser(blockedUserId: Int!): BlockedUser!
+  deleteDislikeSong(songId: Int!, userId: Int!): DislikeSong!
+  deleteDownload(songId: Int!, userId: Int!): Download!
+  deleteGenre(genreId: Int!): Genre!
+  deleteHistory(songId: Int!, userId: Int!): History!
+  deleteLikeAlbum(albumId: Int!, userId: Int!): LikeAlbum!
+  deleteLikeSinger(singerId: Int!, userId: Int!): LikeSinger!
+  deleteLikeSong(songId: Int!, userId: Int!): LikeSong!
+  deleteMessageById(messageId: Int!): Massage!
+  deletePlaylist(playlistId: Int!): Playlist!
+  deletePlaylistSong(playlistId: Int!, songId: Int!): PlaylistSong!
+  deleteSinger(singerId: Int!): Singer!
+  deleteSingerAward(awardId: Int!, singerId: Int!): SingerAward!
+  deleteSingerCountry(countryId: Int!, singerId: Int!): SingerCountry!
+  deleteSingerLanguage(languageId: Int!, singerId: Int!): SingerLanguage!
+  deleteSong(songId: Int!): Song!
+  deleteUser(userId: Int!): User!
+  fetchCountries: String!
+  fetchLanguagesAndSave: String!
+  fetchMusicAwardsAndSave: String!
+  login(loginUserInput: LoginUserInput!): AuthResponse!
+  register(createUserInput: CreateAuthInput!): AuthResponse!
+  removeCollaborator(collaboratorId: Int!, songId: Int!): Song!
+  requestPasswordReset(email: String!): Boolean!
+  resetPassword(newPassword: String!, resetToken: String!): Boolean!
+  updateAlbum(albumId: Int!, file: Upload, updateAlbumInput: UpdateAlbumInput!): Album!
+  updateGenre(file: Upload, genreId: Int!, updateGenreInput: UpdateGenreInput!): Genre!
+  updatePassword(updatePasswordInput: UpdatePasswordInput!): User!
+  updatePlaylist(playlistId: Int!, updatePlaylistInput: UpdatePlaylistInput!): Playlist!
+  updateSinger(file: Upload, singerId: Int!, updateSingerInput: UpdateSingerInput!): Singer!
+  updateSong(albumId: Int, collaboratorIds: [Int!], file: Upload, genreId: Int!, singerId: Int!, songId: Int!, updateSongInput: UpdateSongInput!): Song!
+  updateUser(file: Upload, updateUserInput: UpdateUserInput!, userId: Int!): User!
+  uploadPhotoSong(file: Upload!, songId: Float!): Boolean!
+  yandexAuth(yandexAuthInput: YandexAuthInput!): AuthResponse!
+}
+
+type Playlist {
+  PlaylistSong: [PlaylistSong!]
+  User: User
+  createdAt: DateTime
+  descriptionPlaylist: String
+  id: Int!
+  statusPlaylist: PlaylistStatus!
+  titlePlaylist: String!
+  updatedAt: DateTime
+  userId: Int!
+}
+
+type PlaylistSong {
+  Song: Song
+  createdAt: DateTime!
+  id: Int!
+  playlistId: Int!
+  songId: Int!
+  updatedAt: DateTime!
+}
+
+"""Статусы для плейлиста"""
+enum PlaylistStatus {
+  fromAdmin
+  fromSinger
+  private
+  public
+}
+
+type Query {
+  album(albumId: Int!): Album!
+  albums: [Album!]!
+  countries: [Country!]!
+  country(id: Int!): Country!
+  downloadSong(songId: Int!): String!
+  findAllAwards: [Award!]!
+  findAllBlockedUsers: [BlockedUser!]!
+  findAllDislikeSongs(userId: Int!): [DislikeSong!]!
+  findAllDislikeSongsGlobal: [DislikeSong!]!
+  findAllDownload(userId: Int!): [Download!]!
+  findAllDownloadGlobal: [Download!]!
+  findAllHistory(userId: Int!): [History!]!
+  findAllLikeAlbums(userId: Int!): [LikeAlbum!]!
+  findAllLikeAlbumsGlobal: [LikeAlbum!]!
+  findAllLikeSingers(userId: Int!): [LikeSinger!]!
+  findAllLikeSongs(userId: Int!): [LikeSong!]!
+  findAllLikeSongsGlobal: [LikeSong!]!
+  findAllMessages: [Massage!]!
+  findAllPlaylist: [Playlist!]!
+  findAllSingersAwards: [SingerAward!]!
+  findAllSingersCountries: [SingerCountry!]!
+  findAllSingersLanguages: [SingerLanguage!]!
+  findMessagesByUserId(userId: Int!): [Massage!]!
+  findOneAward(id: Int!): Award!
+  findOneBlockedUser(blockedUserId: Int!, userId: Int!): BlockedUser!
+  findOneSingerAward(singerAwardId: Int!): SingerAward!
+  findOneSingerCountry(singerCountryId: Int!): SingerCountry!
+  findOneSingerLanguage(singerLanguageId: Int!): SingerLanguage!
+  findPlaylist(playlistId: Int!): Playlist!
+  findPlaylistSongs(playlistId: Int!): [PlaylistSong!]!
+  findUserAllSingers: [LikeSinger!]!
+  genre(genreId: Int!): Genre!
+  genres: [Genre!]!
+  genresNew: [Genre!]!
+  language(id: Int!): Language!
+  languages: [Language!]!
+  recommendedAlbums(userId: Int!): [Album!]!
+  recommendedSingers(userId: Int!): [Singer!]!
+  recommendedSongs(userId: Int!): [Song!]!
+  singer(singerId: Int!): Singer!
+  singers: [Singer!]!
+  song(songId: Int!): Song!
+  songs: [Song!]!
+  songsNew: [Song!]!
+  user(userId: Int!): User!
+  users: [User!]!
+}
+
+type Singer {
+  Album: [Album!]
+  SingerAward: [SingerAward!]
+  SingerCountry: [SingerCountry!]
+  SingerLanguage: [SingerLanguage!]
+  Song: [Song!]
+  User: User
+  biography: String
+  birthDate: DateTime!
+  careerEnd: DateTime
+  careerStart: DateTime!
+  createdAt: DateTime
+  deathDate: DateTime
+  group: String
+  id: Int!
+  nickName: String!
+  photoPath: String
+  statusSinger: Boolean
+  updatedAt: DateTime
+}
+
+type SingerAward {
+  Award: Award
+  Singer: Singer
+  awardId: Int!
+  createdAt: DateTime!
+  id: Int!
+  singerId: Int!
+  updatedAt: DateTime!
+}
+
+type SingerCountry {
+  Country: Country
+  Singer: Singer
+  countryId: Int!
+  createdAt: DateTime!
+  id: Int!
+  singerId: Int!
+  updatedAt: DateTime!
+}
+
+type SingerLanguage {
+  Language: Language
+  Singer: Singer
+  createdAt: DateTime!
+  id: Int!
+  languageId: Int!
+  singerId: Int!
+  updatedAt: DateTime!
+}
+
+type Song {
+  Album: Album
+  Collaborators: [SongCollaborator!]
+  Genre: Genre
+  Singer: Singer
+  albumId: Int
+  createdAt: DateTime
+  fileExtension: String
+  genreId: Int!
+  id: Int!
+  isMat: Boolean
+  isSingle: Boolean!
+  photoPath: String
+  releaseDate: DateTime!
+  singerId: Int!
+  songPath: String
+  statusSong: Boolean
+  titleSong: String
+  updatedAt: DateTime
+}
+
+type SongCollaborator {
+  createdAt: DateTime!
+  id: Int!
+  singerId: Int!
+  singerName: String!
+  songId: Int!
+}
+
+input UpdateAlbumInput {
+  descriptionAlbum: String
+  photoPath: String
+  releaseDate: DateTime
+  statusAlbum: Boolean = false
+  titleAlbum: String
+}
+
+input UpdateGenreInput {
+  descriptionGenre: String
+  photoPath: String
+  titleGenre: String
+}
+
+input UpdatePasswordInput {
+  currentPassword: String!
+  id: Int!
+  newPassword: String!
+}
+
+input UpdatePlaylistInput {
+  descriptionPlaylist: String
+  statusPlaylist: PlaylistStatus! = private
+  titlePlaylist: String
+}
+
+input UpdateSingerInput {
+  biography: String
+  birthDate: DateTime
+  careerEnd: DateTime
+  careerStart: DateTime
+  deathDate: DateTime
+  group: String
+  nickName: String
+  photoPath: String
+  statusSinger: Boolean = false
+}
+
+input UpdateSongInput {
+  albumId: Int
+  collaboratorIds: [Int!]
+  genreId: Int
+  isMat: Boolean = false
+  isSingle: Boolean!
+  releaseDate: DateTime
+  singerId: Int
+  songPath: String
+  statusSong: Boolean = false
+  titleSong: String
+}
+
+input UpdateUserInput {
+  photoPath: String
+  userName: String
+}
+
+"""The `Upload` scalar type represents a file upload."""
+scalar Upload
+
+type User {
+  BlockedUser: [BlockedUser!]
+  Playlist: [Playlist!]
+  Singer: [Singer!]
+  SingerCountry: [SingerCountry!]
+  Song: [Song!]
+  createdAt: DateTime!
+  email: String!
+  id: Int!
+  photoPath: String
+  role: UserRole!
+  updatedAt: DateTime!
+  userName: String!
+}
+
+"""Роли пользователей, доступные в системе"""
+enum UserRole {
+  admin
+  singer
+  superAdmin
+  user
+}
+
+input YandexAuthInput {
+  code: String!
+}

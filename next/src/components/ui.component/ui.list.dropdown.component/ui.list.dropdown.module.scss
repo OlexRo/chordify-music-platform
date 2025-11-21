@@ -1,0 +1,210 @@
+.container {
+  position: relative;
+  width: 100%;
+  margin-bottom: 1rem;
+  &.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+/* Контейнер для поля */
+.inputContainer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid white;
+  padding-bottom: 10px;
+  background: transparent;
+  transition: all 0.3s;
+  position: relative;
+}
+
+/* Обертка для инпута и лейбла */
+.inputWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.inputContent {
+  position: relative;
+  width: 100%;
+}
+
+/* Стиль для самого поля ввода */
+.input {
+  width: 100%;
+  background: transparent;
+  outline: none;
+  color: #FFFFFF;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  &:focus {
+    outline: none;
+    border-color: #8C6AB7;
+  }
+}
+
+.inputText {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.placeholder {
+  color: #CECDCD;
+}
+
+.chevronIcon {
+  width: 20px;
+  height: 20px;
+  color: #CECDCD;
+  transition: transform 0.2s;
+  [aria-expanded="true"] & {
+    transform: rotate(180deg);
+  }
+}
+
+/* Стиль для анимированного лейбла */
+.label {
+  position: absolute;
+  left: 0;
+  bottom: 8px;
+  color: #CECDCD;
+  transition: all 0.3s;
+  pointer-events: none;
+  font-size: 14px;
+  &.focused, &.has-value {
+    color: #8C6AB7;
+    bottom: 100%;
+    transform: translateY(-4px);
+    font-size: 12px;
+  }
+}
+
+/* Контейнер для опций */
+.optionsContainer {
+  position: absolute;
+  width: 100%;
+  max-height: 250px;
+  margin-top: 18px;
+  overflow-y: auto;
+  background-color: #342F39;
+  border-radius: 4px;
+  border: 1px solid #2C2C2E;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 50;
+}
+
+/* Стиль для опции */
+.option {
+  position: relative;
+  padding: 12px 16px;
+  cursor: pointer;
+  user-select: none;
+  color: #FFFFFF;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  &:hover {
+    background-color: #3F3F3F;
+  }
+}
+
+.optionActive {
+  background-color: #3F3F3F;
+}
+
+.optionContent {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  overflow: hidden;
+}
+
+.optionText {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.optionSelected {
+  font-weight: 500;
+}
+
+.flag {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.checkIcon {
+  margin-left: auto;
+  color: white;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+/* Поле поиска */
+.searchContainer {
+  position: sticky;
+  top: 0;
+  padding: 8px 12px;
+  background-color: #342F39;
+  z-index: 10;
+  border-bottom: 1px solid #2C2C2E;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  color: #CECDCD;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 8px 8px 8px 32px;
+  background-color: #2C2C2E;
+  border: 1px solid #2C2C2E;
+  border-radius: 4px;
+  color: #FFFFFF;
+  font-size: 14px;
+  transition: all 0.2s;
+  &:focus {
+    outline: none;
+    border-color: #8C6AB7;
+  }
+  &::placeholder {
+    color: #CECDCD;
+  }
+}
+
+.noResults {
+  padding: 12px 16px;
+  text-align: center;
+  color: #CECDCD;
+  font-size: 14px;
+}
+
+.error {
+  margin-top: 4px;
+  color: #ef4444;
+  font-size: 12px;
+}

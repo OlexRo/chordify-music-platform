@@ -1,0 +1,49 @@
+/* Ссылка на жанр */
+.genreLink {
+  @apply w-full flex justify-between items-center cursor-pointer;
+}
+
+/* Контейнер для содержимого */
+.genreContent {
+  @apply flex items-center w-full;
+}
+
+/* Контейнер для изображения */
+.genreImageContainer {
+  @apply flex items-center justify-center bg-surfaceDimmed rounded-full mr-[30px];
+  width: 85px;
+  height: 85px;
+  min-width: 85px; /* Добавьте это, чтобы контейнер не сжимался */
+}
+
+.genreImage {
+  width: 45px;
+  height: 45px;
+  object-fit: contain; /* Это обеспечит правильное масштабирование */
+}
+/* Название жанра */
+.genreTitle {
+  @apply text-textMuted; /* базовый цвет текста */
+  width: 100%;
+  max-width: 100px; /* стандартное ограничение ширины */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Для экранов больше sm (640px) */
+@media (min-width: 450px) {
+  .genreTitle {
+    max-width: none; /* убираем ограничение на больших экранах */
+  }
+}
+
+/* Иконка стрелки */
+.arrowIcon {
+  @apply h-[25px] w-[25px] transition-all duration-500 ease-in-out hover:text-primaryAccent;
+}
+
+/* Контейнер для иконок действий */
+.actionsContainer {
+  @apply flex justify-center items-center gap-2;
+}

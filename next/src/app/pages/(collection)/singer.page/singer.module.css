@@ -1,0 +1,25 @@
+/* Контейнер для секции с певцами */
+.singersContainer {
+  margin-top: 40px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Обертка для отображения певцов в ряд */
+.singersWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+/* Контейнер для секции с альбомами (центрированный) */
+.albumsContainer {
+  @apply mt-[40px] w-full mx-auto;
+}
+
+/* Дочерние элементы внутри контейнера с альбомами */
+.albumsChildren {
+  @apply flex-col;
+}

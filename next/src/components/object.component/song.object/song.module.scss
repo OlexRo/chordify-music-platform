@@ -1,0 +1,98 @@
+// Контейнер одного трека в списке песен
+.songContainer {
+  @apply w-full flex justify-between mb-[20px];
+  position: relative; // Добавляем для позиционирования псевдоэлемента
+
+  // Затемнение для неактивных песен
+  &:has(.songStatus:not(:empty)) {
+    &::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: rgba(0, 0, 0, 0.37);
+      border-radius: 10px;
+      margin: -5px 0px -5px -5px; 
+      pointer-events: none; // Чтобы клики проходили сквозь затемнение
+    }
+  }
+}
+
+.menuButton {
+  @apply p-1;
+}
+
+// Стили для статуса песни
+.songStatus {
+  @apply text-white bg-[#702c2c] px-2 py-[1px] rounded-[4px] text-dynamicLite z-10 relative; // z-10 чтобы текст был поверх затемнения
+  margin-left: 8px;
+}
+
+// Обёртка с изображением и информацией о песне
+.songInfo {
+  @apply flex items-center;
+}
+
+// Индекс песни в списке
+.songIndex {
+  @apply w-[30px];
+}
+
+// Изображение обложки песни
+.songImage {
+  @apply w-[60px] h-[60px] rounded-[10px] object-cover;
+}
+
+// Контейнер с названием и исполнителем
+.songDetails {
+  @apply ml-[15px];
+}
+
+// Название песни (может содержать иконки/другие элементы)
+.songTitle {
+  @apply flex items-center gap-2;
+}
+
+.songSinger {
+  @apply text-textMuted text-dynamicLite; /* базовый цвет текста */
+  display: inline-block;
+  width: 100%;
+  max-width: 100px; /* стандартное ограничение ширины */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Для экранов больше sm (640px) */
+@media (min-width: 450px) {
+  .songSinger {
+    max-width: none; /* убираем ограничение на больших экранах */
+  }
+}
+
+// Иконка дизлайка/отметка, что песня не нравится
+.songDisliked {
+  @apply text-red-500 ml-2;
+}
+
+// Контейнер с кнопками управления (действия над треком)
+.songControls {
+  @apply flex justify-end items-center gap-3; 
+}
+
+// Длительность трека (показывается только на экранах sm и выше)
+.songDuration {
+  @apply hidden sm:block;
+}
+
+// Иконка "избранного" (сердце и т.п.), скрыта на маленьких экранах
+.favoriteIcon {
+  @apply cursor-pointer hidden sm:block; 
+}
+
+// Активное состояние иконки "избранного" (например, когда уже добавлено)
+.favoriteIconActive {
+  @apply text-red-600;
+}

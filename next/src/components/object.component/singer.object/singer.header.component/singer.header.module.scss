@@ -1,0 +1,41 @@
+// Обёртка контента певца: выравнивание, отступы и позиционирование
+.singerContentOverlay {
+  @apply relative h-full flex items-center px-[20px] lg:px-[100px];
+  z-index: 2; 
+}
+
+// Основной блок с информацией о певце
+.singerContentBlock {
+  @apply h-[400px] w-full flex items-center justify-center flex-col lg:flex-row lg:justify-start lg:h-[300px];
+  margin-top: -100px;
+}
+
+// Обёртка изображения певца/обложки
+.songImageCover {
+  @apply w-[250px] h-auto flex justify-center items-center;
+}
+
+// Само изображение: скругление и отступ снизу
+.songImage {
+  @apply rounded-full mb-[20px] lg:mb-0 object-cover;
+}
+
+// Контейнер с текстовой информацией о певце
+.singerData {
+  @apply ml-0 text-dynamicBase lg:ml-[40px]; 
+}
+
+// Общий стиль текстов (имя, описание)
+.singerText {
+  @apply mb-[5px] text-center lg:text-left;
+}
+
+// Заголовок (имя певца)
+.singerTitle {
+  @apply mb-2 md:mb-[15px] font-bold text-dynamicTitle text-center lg:text-left;
+}
+
+// Описание певца
+.singerDescription {
+  @apply w-full max-w-[680px] text-textMuted text-dynamicBase leading-6 text-center lg:text-left md:leading-[30px] overflow-hidden text-ellipsis line-clamp-4;
+}

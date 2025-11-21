@@ -1,0 +1,10 @@
+model Download {
+  id        Int      @id @default(autoincrement())
+  flag      Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @default(now()) @updatedAt
+  userId    Int
+  User      User     @relation("DownloadUser", fields: [userId], references: [id], onDelete: Cascade)
+  songId    Int
+  Song      Song     @relation("DownloadSong", fields: [songId], references: [id], onDelete: Cascade)
+}

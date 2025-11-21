@@ -1,0 +1,9 @@
+/* Стили для кнопки предыдущей песни */
+.musicBarPrevButton {
+  @apply ml-[25px] text-primaryAccent hidden sm:flex;
+}
+
+/* Стили для иконки кнопки предыдущей песни */
+.iconPrevButton {
+  @apply h-[30px] w-[30px];
+}

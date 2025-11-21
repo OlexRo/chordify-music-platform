@@ -1,0 +1,8 @@
+model SongCollaborator {
+  id         Int      @id @default(autoincrement())
+  songId     Int
+  Song       Song     @relation(fields: [songId], references: [id], onDelete: Cascade)
+  singerId   Int // ID певца (может быть удален)
+  singerName String   @db.VarChar(100) // Имя певца на момент добавления
+  createdAt  DateTime @default(now())
+}

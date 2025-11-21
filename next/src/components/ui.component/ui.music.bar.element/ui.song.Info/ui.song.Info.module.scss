@@ -1,0 +1,24 @@
+/* Стили для контейнера информации о песне */
+.musicBarSongInfo {
+  @apply flex items-center w-full sm:w-auto;
+}
+
+/* Стили для изображения песни */
+.musicBarSongImage {
+  @apply w-[50px] h-[50px] mr-[10px] rounded-[10px] sm:mr-[20px] sm:w-[55px] sm:h-[55px];
+}
+
+/* Стили для текста песни */
+.musicBarSongText {
+  @apply min-w-[150px] sm:min-w-[250px];
+}
+
+/* Стили для названия песни */
+.musicBarSongTitle {
+  @apply mb-[3px] text-white sm:mb-[5px] text-dynamicBase;
+}
+
+/* Стили для имени исполнителя */
+.musicBarSingerName {
+  @apply text-textMuted text-dynamicLite;
+}

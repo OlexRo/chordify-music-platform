@@ -1,0 +1,6 @@
+@import '../../../../styles/gradientOverlay.scss';
+
+/* Градиентный оверлей поверх изображения альбома */
+.gradientOverlay {
+  @apply gradient-overlay absolute inset-0 flex flex-col p-4 justify-end items-center;
+}

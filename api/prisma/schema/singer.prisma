@@ -1,0 +1,22 @@
+model Singer {
+  id             Int              @id @default(autoincrement())
+  statusSinger   Boolean          @default(false)
+  group          String?          @db.VarChar(100)
+  nickName       String           @unique @db.VarChar(50)
+  biography      String?          @db.Text
+  photoPath      String?          @db.VarChar(255)
+  birthDate      DateTime
+  deathDate      DateTime?        @db.Timestamp
+  careerStart    DateTime
+  careerEnd      DateTime?        @db.Timestamp
+  createdAt      DateTime         @default(now())
+  updatedAt      DateTime         @default(now()) @updatedAt
+  userId         Int              @unique
+  User           User             @relation("SingerUser", fields: [userId], references: [id], onDelete: Cascade)
+  Album          Album[]          @relation("SingerAlbum")
+  Song           Song[]           @relation("SingerSong")
+  LikeSinger     LikeSinger[]     @relation("LikeSinger")
+  SingerAward    SingerAward[]    @relation("SingerAward")
+  SingerCountry  SingerCountry[]  @relation("SingerCountry")
+  SingerLanguage SingerLanguage[] @relation("SingerLanguage")
+}

@@ -1,0 +1,4 @@
+/* Основные стили для контейнера секции */
+.sectionContainer {
+  @apply w-full min-h-[700px] pt-[50px] rounded-tr-[30px] bg-surfaceDark px-[20px] lg:px-[100px];
+}

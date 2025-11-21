@@ -1,0 +1,65 @@
+/* Основной контейнер для песен с адаптивной сеткой */
+.songsGrid {
+  @apply grid grid-cols-1 w-full;
+}
+
+/* Гибкий контейнер информации об альбоме с мобильной адаптацией */
+.albumInfoContainer {
+  @apply flex flex-col h-full md:flex-row items-center md:items-end mb-[70px] relative;
+}
+
+/* Адаптивное изображение альбома для разных экранов */
+.albumImage {
+  @apply w-[200px] h-[200px] md:w-[250px] md:h-[250px] md:mr-[40px] rounded-[10px] mb-4 md:mb-0;
+}
+
+/* Кнопка "Избранное" с изменяемым позиционированием на разных устройствах */
+.favoriteButton {
+    @apply absolute top-5 right-5 p-3 z-10;
+}
+
+/* Текстовый блок с адаптивным выравниванием контента */
+.albumTextContainer {
+  @apply flex flex-col justify-end w-full max-w-[770px] text-center md:text-left;
+}
+
+/* Заголовок типа альбома с динамическим размером шрифта */
+.albumTitle {
+  @apply mb-2 md:mb-[15px] text-dynamicBase;
+}
+
+/* Название альбома с адаптивной типографикой */
+.albumName {
+  @apply mb-2 md:mb-[15px] font-bold text-dynamicTitle;
+}
+
+/* Описание альбома с ограничением строк на мобильных */
+.albumDescription {
+  @apply mb-4 md:mb-[15px] text-textMuted text-dynamicLite leading-6 md:leading-[30px];
+}
+
+/* Информация об авторе с динамическим размером текста */
+.albumAuthor {
+  @apply text-textMuted text-dynamicLite flex gap-1 border-l-2 pl-2 border-primaryAccent;
+}
+
+/* Иконка сердца с адаптивными размерами */
+.albumIcon {
+  @apply w-5 h-5 md:w-[25px] md:h-[25px];
+}
+
+/* Мобильная адаптация для маленьких экранов */
+@media (max-width: 640px) {
+  .albumInfoContainer {
+    padding: 0 1rem; /* Горизонтальные отступы для мобильных */
+  }
+  .albumName {
+    font-size: 1.5rem; /* Уменьшенный размер шрифта для названия */
+  }
+  .albumDescription {
+    display: -webkit-box; /* Обрезка длинного текста до 3 строк */
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}

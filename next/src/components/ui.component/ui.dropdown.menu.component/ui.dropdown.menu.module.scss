@@ -1,0 +1,36 @@
+/* Основной контейнер меню */
+.menuContainer {
+  @apply relative;
+}
+
+/* Стили для кнопки меню */
+.menuButton {
+  @apply p-1;
+}
+
+/* Иконка меню */
+.menuIcon {
+  @apply text-white;
+}
+
+/* Анимация выпадающего меню */
+.menuTransition {
+  @apply transition-transform origin-top-right;
+}
+
+/* Стили для выпадающего списка */
+.menuItems {
+  @apply absolute right-0 mt-2 w-56 origin-top-right rounded-[10px] bg-[#342F39] z-50 shadow-lg;
+  @apply border border-[#2C2C2E] divide-y divide-[#2C2C2E];
+}
+
+/* Стили для элементов меню */
+.menuItem {
+  @apply flex w-full items-center px-4 py-2 text-sm text-white;
+  @apply transition-colors cursor-pointer hover:bg-[#3F3F3F];
+}
+
+/* Стили для активного элемента меню */
+.menuItemActive {
+  @apply bg-[#3F3F3F] text-white rounded-[5px];
+}

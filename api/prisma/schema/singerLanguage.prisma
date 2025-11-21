@@ -1,0 +1,9 @@
+model SingerLanguage {
+  id         Int      @id @default(autoincrement())
+  languageId Int      @unique
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @default(now()) @updatedAt
+  Language   Language @relation("Language", fields: [languageId], references: [id], onDelete: Cascade)
+  singerId   Int
+  Singer     Singer   @relation("SingerLanguage", fields: [singerId], references: [id], onDelete: Cascade)
+}

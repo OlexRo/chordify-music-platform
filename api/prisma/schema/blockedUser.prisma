@@ -1,0 +1,8 @@
+model BlockedUser {
+  id        Int       @id @default(autoincrement())
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @default(now()) @updatedAt
+  userId    Int
+  User      User      @relation("BlockedUser", fields: [userId], references: [id], onDelete: Cascade)
+  messages  Massage[] @relation("BlockedUserMessages")
+}

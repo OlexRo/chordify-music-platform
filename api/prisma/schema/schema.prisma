@@ -1,0 +1,11 @@
+// Генератор Prisma Client для создания базы данных
+generator client {
+  provider        = "prisma-client-js"
+  previewFeatures = ["prismaSchemaFolder"]
+}
+
+// Настройки для подключения к БД
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}

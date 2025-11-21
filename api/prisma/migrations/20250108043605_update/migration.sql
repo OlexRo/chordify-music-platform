@@ -1,0 +1,2 @@
+-- AlterTable
+ALTER TABLE "Song" ADD COLUMN     "status" INTEGER NOT NULL DEFAULT 0;

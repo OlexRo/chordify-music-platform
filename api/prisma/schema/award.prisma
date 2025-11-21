@@ -1,0 +1,7 @@
+model Award {
+  id          Int           @id @default(autoincrement())
+  titleAward  String        @unique @db.VarChar(100)
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @default(now()) @updatedAt
+  SingerAward SingerAward[] @relation("SingerAward")
+}

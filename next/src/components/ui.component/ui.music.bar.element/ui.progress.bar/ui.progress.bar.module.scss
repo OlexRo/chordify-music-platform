@@ -1,0 +1,15 @@
+@import '../../../../styles/range.scss';
+
+/* Стили для шкалы прогресса */
+.musicBarProgressBar {
+  @apply w-[625px] flex items-center gap-3 text-textMuted;
+}
+
+/* Стили для ползунка громкости */
+.musicBarVolumeSlider {
+  @apply custom-range;
+}
+
+.timeProgressBar {
+  @apply text-dynamicLite
+}

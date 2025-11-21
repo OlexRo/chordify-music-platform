@@ -1,0 +1,34 @@
+/* Верхняя секция */
+.topSection {
+  @apply flex flex-wrap justify-between gap-5 lg:gap-4 h-full w-full;
+}
+
+/* Серединная секция */
+.middleSection {
+  @apply flex flex-wrap justify-between gap-5 lg:gap-4 h-full w-full;
+}
+
+/* Нижняя секция */
+.bottomSection {
+  @apply w-full mt-5 lg:mt-[35px] flex justify-between flex-wrap;
+}
+
+/* Нижние карточки */
+.bottomCard {
+  @apply w-full xl:w-[34%] 2xl:w-[34%] rounded-[10px] bg-surfaceDimmed h-[170px];
+}
+
+/* Последняя карточка в нижней секции */
+.lastBottomCard {
+  @apply w-full lg:w-[27%] xl:w-[28%] rounded-[10px] bg-surfaceDimmed h-[170px] mt-5 lg:mt-[0px];
+}
+
+/* Сообщения о загрузке */
+.loadingMessage {
+  @apply text-purple-500;
+}
+
+/* Сообщения об ошибках */
+.errorMessage {
+  @apply text-red-500;
+}

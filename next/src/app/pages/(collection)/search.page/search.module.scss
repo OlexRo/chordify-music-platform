@@ -1,0 +1,64 @@
+/* Контейнер для секции с песнями */
+.songsContainer {
+  @apply mt-[40px] w-full flex-col;
+}
+
+/* Дочерние элементы внутри контейнера с песнями */
+.songsChildren {
+  @apply flex-col;
+}
+
+/* Обертка для отображения песен в несколько колонок */
+.songsWrapper {
+  @apply flex flex-wrap;
+}
+
+/* Колонка для отображения песен */
+.songColumn {
+  @apply w-full xl:w-1/2;
+}
+
+/* Левая колонка с отступом справа */
+.songColumnLeft {
+  @apply pr-2;
+}
+
+/* Правая колонка с отступом слева */
+.songColumnRight {
+  @apply pl-2;
+}
+
+/* Контейнер для секции с альбомами */
+.albumsContainer {
+  @apply mt-[40px] w-full mx-auto;
+}
+
+/* Дочерние элементы внутри контейнера с альбомами */
+.albumsChildren {
+  @apply flex-col;
+}
+
+/* Обертка для отображения альбомов в ряд (с равномерным распределением) */
+.albumsWrapper {
+  @apply flex justify-between flex-wrap;
+}
+
+/* Контейнер для секции с певцами */
+.singersContainer {
+  @apply mt-[40px] w-full mx-auto;
+}
+
+/* Обертка для отображения певцов в ряд */
+.singersWrapper {
+  @apply flex flex-wrap justify-between gap-4;
+}
+
+/* Контейнер для секции с новинками по жанрам */
+.genreNewsContainer {
+  @apply mt-[40px] w-full flex-col;
+}
+
+/* Сетка для жанров с горизонтальным скроллом (на мобильных) */
+.genreGrid {
+  @apply w-full flex flex-wrap gap-4 overflow-x-auto;
+}

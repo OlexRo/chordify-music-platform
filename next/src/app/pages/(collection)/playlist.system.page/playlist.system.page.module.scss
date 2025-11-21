@@ -1,0 +1,24 @@
+.headerContainer {
+	@apply flex justify-center items-center gap-5
+}
+
+/* Контейнер для секции с песнями (чарты на каждый день) */
+.songsContainer {
+  @apply mt-[40px] w-full flex-col;
+}
+
+/* Дочерние элементы внутри контейнера с песнями */
+.songsChildren {
+  @apply flex-col;
+}
+
+/* Сетка для плейлистов (2 колонки на мобильных, 4 на десктопах) */
+.playlistWrapper {
+  @apply grid grid-cols-1 lg:grid-cols-4 sm:grid-cols-2 gap-10;
+  width: 100%;
+}
+
+/* Обертка для отображения альбомов в ряд (с равномерным распределением) */
+.albumsWrapper {
+  @apply flex justify-center sm:justify-between flex-wrap gap-7 sm:gap-5;
+}

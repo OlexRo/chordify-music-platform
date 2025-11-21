@@ -1,0 +1,94 @@
+/* Сетка для отображения коллекций (трендов) */
+.trendsGrid {
+  @apply mb-[40px] grid grid-cols-1 lg:grid-cols-2 gap-4;
+}
+
+/* Контейнер для секции с песнями (чарты на каждый день) */
+.songsContainer {
+  @apply mt-[40px] w-full flex-col;
+}
+
+/* Дочерние элементы внутри контейнера с песнями */
+.songsChildren {
+  @apply flex-col;
+}
+
+/* Обертка для отображения песен в несколько колонок */
+.songsWrapper {
+  @apply flex flex-wrap;
+}
+
+/* Колонка для отображения песен (ширина 100% на мобильных, 50% на больших экранах) */
+.songColumn {
+  @apply w-full xl:w-1/2;
+}
+
+/* Левая колонка с отступом справа (для разделения колонок) */
+.songColumnLeft {
+  @apply pr-2;
+}
+
+/* Правая колонка с отступом слева (адаптивный отступ на мобильных) */
+.songColumnRight {
+  @apply pl-2 md:pl-0;
+}
+
+/* Контейнер для секции с альбомами (центрированный) */
+.albumsContainer {
+  @apply mt-[40px] w-full mx-auto;
+}
+
+/* Дочерние элементы внутри контейнера с альбомами */
+.albumsChildren {
+  @apply flex-col;
+}
+
+/* Обертка для отображения альбомов в ряд (с равномерным распределением) */
+.albumsWrapper {
+  @apply flex justify-center sm:justify-between flex-wrap gap-7 sm:gap-5;
+}
+
+/* Обертка для исполнителей (с небольшими промежутками между элементами) */
+.singerWrapper {
+  @apply flex justify-center sm:justify-between flex-wrap gap-7 sm:gap-5;
+}
+
+/* Сетка для плейлистов (2 колонки на мобильных, 4 на десктопах) */
+.playlistWrapper {
+  @apply grid grid-cols-1 lg:grid-cols-4 sm:grid-cols-2 gap-10;
+  width: 100%;
+}
+
+/* Контейнер для секции с певцами (звезды завтрашнего дня) */
+.singersContainer {
+  @apply mt-[40px] w-full mx-auto;
+}
+
+/* Контейнер для секции с музыкальными новинками */
+.musicNewsContainer {
+  @apply mt-[40px] w-full flex-col;
+}
+
+/* Дочерние элементы внутри контейнера с музыкальными новинками */
+.musicNewsChildren {
+  @apply flex-col;
+}
+
+/* Контейнер для секции с новинками по жанрам */
+.genreNewsContainer {
+  @apply mt-[40px] w-full flex-col;
+}
+
+/* Обертка для жанров (с равномерным распределением по ширине) */
+.genresWrapper {
+  @apply w-full flex justify-between flex-wrap;
+}
+
+/* Сетка для жанров с горизонтальным скроллом (на мобильных) */
+.genreGrid {
+  @apply w-full flex flex-wrap gap-4 overflow-x-auto;
+}
+
+.counterButton {
+  @apply w-8 h-8 flex items-center justify-center rounded-full text-neutralWhite;
+}

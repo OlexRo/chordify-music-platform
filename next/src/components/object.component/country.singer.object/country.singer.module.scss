@@ -1,0 +1,67 @@
+/* Верхняя секция страницы */
+.topSection {
+  @apply flex flex-wrap justify-between gap-5 lg:gap-4 h-full w-full;
+}
+
+/* Секция профиля исполнителя */
+.singerProfileSection {
+  @apply w-full lg:w-[27%] xl:w-[28%] h-[300px] rounded-[10px] bg-surfaceDimmed order-2 lg:order-3;
+}
+
+/* Средняя секция страницы */
+.middleSection {
+  @apply flex flex-wrap justify-between gap-5 lg:gap-4 h-full w-full;
+}
+
+/* График статистики */
+.statsChart {
+  @apply w-full lg:w-[70%] h-[500px] lg:h-[665px] mt-5 lg:mt-[35px] rounded-[10px] bg-surfaceDimmed;
+}
+
+/* Обертка для дополнительного графика */
+.coverStatsChart {
+  @apply w-full xl:w-[27%] 2xl:w-[28%] h-full rounded-[10px];
+}
+
+/* Боковая карточка */
+.sideCard {
+  @apply p-[30px] h-[140px] rounded-[10px] bg-surfaceDimmed flex flex-col justify-center xl:mt-[35px];
+}
+
+/* Заголовок карточки */
+.cardTitle {
+  @apply mb-[15px];
+}
+
+/* Секция наследия/достижений */
+.legacySection {
+  @apply mt-[20px] w-full text-dynamicLite; 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Кнопка действия */
+.buttonSection {
+  @apply bg-primaryAccent w-[115px] h-[30px] rounded-[5px] flex justify-center items-center;
+}
+
+/* Нижняя карточка */
+.bottomCard {
+  @apply w-full xl:w-[34%] 2xl:w-[34%] rounded-[10px] bg-surfaceDimmed h-[170px];
+}
+
+/* Последняя нижняя карточка */
+.lastBottomCard {
+  @apply w-full xl:w-[27%] 2xl:w-[28%] rounded-[10px] bg-surfaceDimmed h-[170px] mt-5 xl:mt-[0px];
+}
+
+/* Сообщение о загрузке */
+.loadingMessage {
+  @apply text-primaryAccent;
+}
+
+/* Сообщение об ошибке */
+.errorMessage {
+  @apply text-red-500;
+}

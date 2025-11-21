@@ -1,0 +1,19 @@
+.singerNewCover {
+  @apply w-full max-w-[200px]
+}
+
+.songImage {
+  @apply w-[200px] h-[200px] mb-[20px] rounded-[10px];
+}
+
+.singerTitle {
+  @apply w-full flex items-center gap-2 max-w-[200px] text-dynamicBase mb-[10px];
+}
+
+.singerTitleBottom {
+  @apply w-full max-w-[200px] text-dynamicLite text-textMuted;
+}
+
+.singerContainerContent {
+  @apply w-full flex justify-between items-center
+}

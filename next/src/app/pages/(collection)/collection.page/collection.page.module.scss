@@ -1,0 +1,57 @@
+/* Контейнер для секции с альбомами */
+.albumsContainer {
+  margin-top: 25px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Обертка для отображения альбомов в ряд */
+.albumsWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+/* Контейнер для секции с певцами (звезды завтрашнего дня) */
+.singersContainer {
+  @apply mt-[25px] w-full mx-auto;
+}
+
+/* Основной контейнер для песен с адаптивной сеткой */
+.songsGrid {
+  @apply grid grid-cols-1 gap-3 md:gap-5 w-full;
+}
+
+/* Контейнер для секции с певцами */
+.singersContainer {
+  margin-top: 25px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Обертка для отображения певцов в ряд */
+.singersWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+/* Контейнер для секции с певцами */
+.singersContainer {
+  margin-top: 25px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Обертка для отображения певцов в ряд */
+.singersWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+}

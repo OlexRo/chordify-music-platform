@@ -1,0 +1,9 @@
+/* Стили для кнопки следующей песни */
+.musicBarNextButton {
+  @apply mr-[25px] text-primaryAccent hidden sm:flex;
+}
+
+/* Стили для иконки кнопки следующей песни */
+.forwardIcon {
+  @apply h-[20px] w-[20px];
+}

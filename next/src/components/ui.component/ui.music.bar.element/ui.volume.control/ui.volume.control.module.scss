@@ -1,0 +1,21 @@
+@import '../../../../styles/range';
+
+/* Стили для контейнера управления звуком */
+.musicBarVolumeControls {
+  @apply justify-center items-center hidden xl:flex;
+}
+
+/* Стили для кнопки отключения звука */
+.musicBarMuteButton {
+  @apply text-textMuted mr-[20px]; 
+}
+
+/* Стили для ползунка громкости */
+.musicBarVolumeSlider {
+  @apply custom-range; 
+}
+
+/* Стили для иконок управления громкостью */
+.iconsVolumeControl {
+  @apply h-[20px] w-[20px]; 
+}

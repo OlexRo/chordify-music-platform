@@ -1,0 +1,99 @@
+/* Основной контейнер компонента формы входа */
+.container {
+  @apply relative;
+}
+
+/* Обертка формы с центрированием содержимого */
+.formCover {
+  @apply flex flex-col justify-center;
+}
+
+/* Стили для заголовка формы */
+.title {
+  @apply text-[35px] mb-[10px];
+}
+
+/* Основное описание под логотипом */
+.description {
+  @apply mb-[10px] text-dynamicBase text-textMuted;
+}
+
+/* Дополнительное описание (меньший акцент) */
+.description_lite {
+  @apply mb-[10px] text-dynamicBase text-textMuted;
+}
+
+/* Обертка для каждого поля ввода */
+.inputWrapper {
+  @apply w-full mb-[30px];
+}
+
+/* Стили для сообщений об ошибках валидации */
+.errorMessage {
+  @apply mt-[10px] text-red-500;
+}
+
+/* Стили для кнопки отправки формы */
+.submitButton {
+  @apply w-full mb-[23px];
+}
+
+/* Контейнер для разделителя "Или" */
+.socialDivider { 
+  @apply w-full mb-[10px] flex flex-col items-center;
+}
+
+/* Обертка линии разделителя */
+.dividerLine {
+  @apply w-full flex items-center;
+}
+
+/* Стили для линии разделителя */
+.line {
+  @apply flex-grow h-px bg-gray-300;
+}
+
+/* Текст в разделителе ("Или") */
+.dividerText {
+  @apply px-2.5 text-textMuted;
+}
+
+/* Контейнер для кнопок социальных сетей */
+.socialButtons {
+  @apply w-full my-[20px] flex gap-4;
+}
+
+/* Стили для кнопок социальных сетей */
+.socialButton {
+  @apply w-full px-4 py-2 border text-white rounded;
+}
+
+/* Контейнер для поля ввода с относительным позиционированием */
+.inputContainer {
+  @apply relative;
+}
+
+/* Кнопка переключения видимости пароля */
+.passwordToggle {
+  @apply absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-gray-600 focus:outline-none;
+}
+
+/* Иконка глаза (видимость пароля) */
+.eyeIcon {
+  @apply w-5 h-5;
+}
+
+/* Логотип и заголовок контейнер */
+.logoContainer {
+  @apply flex flex-col mb-[30px];
+}
+
+/* Логотип и текст контейнер */
+.logoTextContainer {
+  @apply flex items-center gap-3 mb-[20px];
+}
+
+/* Текст логотипа */
+.logoText {
+  @apply text-buttonAccent font-bold text-[18px];
+}

@@ -1,0 +1,80 @@
+/* Основной контейнер */
+.container {
+	@apply relative;
+}
+
+/* Основной блок формы */
+.form {
+	@apply bg-surfaceDark rounded-xl p-6;
+}
+
+/* Заголовок формы */
+.title {
+	@apply text-2xl font-bold text-center mb-6;
+}
+
+/* Контейнер-сетка */
+.gridContainer {
+	@apply grid gap-6 mb-6;
+}
+
+/* Обертка для отдельного поля ввода */
+.inputWrapper {
+	@apply space-y-2;
+}
+
+/* Сообщение об ошибке */
+.errorMessage {
+	@apply text-red-500 mt-1 text-sm;
+}
+
+/* Кнопка отправки формы */
+.submitButton {
+	@apply w-full mt-4;
+}
+
+/* Метка для textarea */
+.textareaLabel {
+	@apply relative w-full block mt-[30px];
+}
+
+.dropdown {
+	@apply w-full mb-[30px];
+}
+
+.label {
+	@apply text-dynamicLite text-textMuted;
+}
+
+/* Placeholder для textarea */
+.textareaPlaceholder {
+	@apply absolute left-0 -top-6 text-sm text-neutralWhite opacity-70 transition-all duration-300;
+}
+
+/* Сама textarea */
+.textarea {
+	@apply w-full bg-transparent border-b py-1 text-textMuted outline-none resize-none transition-all duration-300;
+	min-height: 100px;
+	&:focus {
+		@apply border-primaryAccent;
+		& + .textareaPlaceholder {
+			@apply text-primaryAccent opacity-100;
+		}
+	}
+	&::placeholder {
+		@apply opacity-0;
+	}
+}
+
+/* Метка для select */
+.selectLabel {
+	@apply flex flex-col gap-1 text-textMuted;
+}
+
+/* Стили для select */
+.selectInput {
+	@apply bg-surfaceDark border-b py-2 text-white w-full outline-none;
+	&:focus {
+		@apply border-primaryAccent;
+	}
+}

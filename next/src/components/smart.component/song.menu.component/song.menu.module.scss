@@ -1,0 +1,56 @@
+/* Основной контейнер меню */
+.menuContainer {
+  @apply relative;
+}
+
+/* Стили для кнопки меню */
+.menuButton {
+  @apply p-1;
+}
+
+/* Анимация выпадающего меню */
+.menuTransition {
+  @apply transition-transform origin-top-right;
+}
+
+/* Стили для выпадающего списка */
+.menuItems {
+  @apply absolute right-0 mt-2 w-56 origin-top-right rounded-[10px] bg-[#342F39] z-50 shadow-lg;
+  @apply border border-[#2C2C2E] divide-y divide-[#2C2C2E];
+}
+
+/* Стили для элементов меню */
+.menuItem {
+  @apply flex w-full items-center px-4 py-2 text-sm text-white;
+  @apply transition-colors cursor-pointer hover:bg-[#3F3F3F];
+  svg {
+    @apply mr-3 h-5 w-5;
+  }
+}
+
+/* Стили для активного элемента меню */
+.menuItemActive {
+  @apply bg-[#3F3F3F] text-white rounded-[5px];
+}
+
+/* Стили для иконки дизлайка */
+.iconDislike {
+  @apply text-[#CECDCD] hover:text-[#8C6AB7];
+}
+
+/* Модальное окно */
+.modalContainer {
+  @apply bg-[#342F39] text-white border border-[#2C2C2E] rounded-[20px];
+  h2 {
+    @apply text-xl font-semibold mb-4 border-b border-[#2C2C2E] pb-2;
+  }
+}
+
+/* Стили для ошибок и состояний */
+.disabled {
+  @apply opacity-50 cursor-not-allowed;
+}
+
+.error {
+  @apply mt-1 text-xs text-[#ef4444];
+}

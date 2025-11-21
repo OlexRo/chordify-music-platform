@@ -1,0 +1,30 @@
+model User {
+  id                 Int           @id @default(autoincrement())
+  userName           String        @db.VarChar(100)
+  email              String        @unique @db.VarChar(64)
+  yandexId           String?       @unique @db.VarChar(64)
+  role               UserRole      @default(user)
+  photoPath          String?       @db.VarChar(255)
+  hashedPassword     String        @db.VarChar(255)
+  resetPasswordToken String?       @db.VarChar(255)
+  createdAt          DateTime      @default(now())
+  updatedAt          DateTime      @default(now()) @updatedAt
+  BlockedUser        BlockedUser[] @relation("BlockedUser")
+  Singer             Singer[]      @relation("SingerUser")
+  Massage            Massage[]     @relation("MassageUser")
+  Genre              Genre[]       @relation("GenreUser")
+  Playlist           Playlist[]    @relation("PlaylistUser")
+  LikeAlbum          LikeAlbum[]   @relation("LikeAlbumUser")
+  LikeSong           LikeSong[]    @relation("LikeSongUser")
+  DislikeSong        DislikeSong[] @relation("DislikeSongUser")
+  History            History[]     @relation("HistoryUser")
+  Download           Download[]    @relation("DownloadUser")
+  LikeSinger         LikeSinger[]  @relation("LikeSingerUser")
+}
+
+enum UserRole {
+  user
+  singer
+  admin
+  superAdmin
+}

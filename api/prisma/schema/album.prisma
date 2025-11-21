@@ -1,0 +1,14 @@
+model Album {
+  id               Int         @id @default(autoincrement())
+  statusAlbum      Boolean     @default(false)
+  titleAlbum       String      @db.VarChar(150)
+  descriptionAlbum String?     @db.Text
+  photoPath        String?     @db.VarChar(255)
+  releaseDate      DateTime
+  createdAt        DateTime    @default(now())
+  updatedAt        DateTime    @default(now()) @updatedAt
+  singerId         Int
+  Singer           Singer      @relation("SingerAlbum", fields: [singerId], references: [id], onDelete: Cascade)
+  Song             Song[]      @relation("AlbumSong")
+  LikeAlbum        LikeAlbum[] @relation("LikeAlbum")
+}

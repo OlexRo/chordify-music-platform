@@ -1,0 +1,9 @@
+/* Основной контейнер для поискового поля */
+.searchContainer {
+  @apply h-[50px] px-[20px] bg-surfaceDark rounded-[10px] border border-primaryAccent flex justify-center items-center w-full gap-3;
+}
+
+/* Стили для текстового поля ввода */
+.searchInput {
+  @apply w-full border-0 bg-transparent outline-none focus:ring-0 focus:outline-none;
+}

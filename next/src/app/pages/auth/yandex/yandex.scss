@@ -1,0 +1,62 @@
+/* Стили для анимации Яндекса */
+.yandex-loader {
+  position: relative;
+  width: 120px;
+  height: 120px;
+}
+
+.yandex-circle {
+  width: 100%;
+  height: 100%;
+  border: 8px solid rgba(255, 204, 0, 0.2);
+  border-top-color: #FC3F1D;
+  border-radius: 50%;
+  animation: yandex-spin 1.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.yandex-inner {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 50px;
+  height: 50px;
+  background: #FC3F1D;
+  border-radius: 50%;
+  animation: yandex-pulse 2s ease-in-out infinite;
+}
+
+.yandex-progress-bar {
+  height: 100%;
+  width: 35%;
+  background: linear-gradient(90deg, #FC3F1D, #FFCC00);
+  border-radius: 4px;
+  animation: yandex-progress 1.8s ease-in-out infinite alternate;
+}
+
+@keyframes yandex-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes yandex-pulse {
+  0% { transform: translate(-50%, -50%) scale(0.8); }
+  50% { transform: translate(-50%, -50%) scale(1); }
+  100% { transform: translate(-50%, -50%) scale(0.8); }
+}
+
+@keyframes yandex-progress {
+  0% { transform: translateX(-10%); width: 20%; }
+  100% { transform: translateX(110%); width: 40%; }
+}
+
+/* Цветовая палитра Яндекса */
+:root {
+  --yandex-red: #FC3F1D;
+  --yandex-yellow: #FFCC00;
+  --yandex-dark: #1A1A1A;
+}
+
+.bg-yandex-bg-from { background-color: #141414; }
+.bg-yandex-bg-to { background-color: #2a2a2a; }
+.text-yandex-subtext { color: #AAAAAA; }
+.bg-yandex-progress-bg { background-color: rgba(255,255,255,0.1); }

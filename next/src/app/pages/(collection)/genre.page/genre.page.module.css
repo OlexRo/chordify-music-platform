@@ -1,0 +1,127 @@
+.genreNewsContainer {
+  @apply mt-[40px] w-full flex-col;
+}
+
+.genresWrapper {
+  @apply w-full flex justify-between flex-wrap;
+}
+
+.newGenreGrid {
+  @apply w-full mb-[40px] flex flex-wrap gap-4 overflow-x-auto;
+}
+
+.genreGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+/* Большие экраны - 3 колонки (начинается раньше) */
+@media (max-width: 1576px) {
+  .genreGrid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+}
+
+/* Средние экраны - 2 колонки */
+@media (max-width: 1200px) {
+  .genreGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+
+/* Планшеты - 1 колонка */
+@media (max-width: 768px) {
+  .genreGrid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+}
+
+/* Мобильные - компактнее */
+@media (max-width: 480px) {
+  .genreGrid {
+    gap: 12px;
+  }
+  
+  .genreLink {
+    padding: 10px;
+  }
+}
+
+/* Остальные стили остаются без изменений */
+.genreLink {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  padding: 12px;
+  background: var(--surface-dimmed);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+
+.genreLink:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.genreContent {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 15px;
+}
+
+.genreImageContainer {
+  width: 60px;
+  height: 60px;
+  min-width: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-dark);
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.genreImage {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+}
+
+.genreTitle {
+  font-size: 16px;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.actionsContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.arrowIcon {
+  height: 20px;
+  width: 20px;
+  transition: all 0.3s ease;
+  color: var(--text-muted);
+}
+
+.arrowIcon:hover {
+  color: var(--primary-accent);
+}
+
+.headerContainer {
+	@apply flex justify-center items-center gap-5
+}

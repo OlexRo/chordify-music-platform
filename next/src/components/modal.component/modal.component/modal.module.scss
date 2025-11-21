@@ -1,0 +1,76 @@
+/* Основной контейнер модального окна с z-index */
+.modalDialog {
+  @apply relative z-10;
+}
+
+/* Затемняющая подложка модального окна */
+.modalOverlay {
+  @apply fixed inset-0 bg-black/75;
+}
+
+/* Контейнер для прокрутки содержимого модалки */
+.modalContainer {
+  @apply fixed inset-0 overflow-y-auto;
+}
+
+/* Внутренний контейнер для центрирования контента */
+.modalInnerContainer {
+  @apply flex min-h-full items-center justify-center p-4 text-center overflow-visible;
+  /* Добавили overflow-visible */
+}
+
+/* Основная панель модального окна с тенью и скруглениями */
+.modalPanel {
+  @apply w-full max-w-lg flex flex-col p-[20px] md:p-[40px] transform overflow-visible rounded-2xl bg-surfaceDark text-left align-middle shadow-xl transition-all;
+  /* Изменили overflow-hidden на overflow-visible */
+}
+
+/* Анимация появления (общие параметры) */
+.enter {
+  @apply ease-out duration-300;
+}
+
+/* Начальное состояние при появлении */
+.enterFrom {
+  @apply opacity-0;
+}
+
+/* Конечное состояние при появлении */
+.enterTo {
+  @apply opacity-100;
+}
+
+/* Анимация исчезновения (общие параметры) */
+.leave {
+  @apply ease-in duration-200;
+}
+
+/* Начальное состояние при исчезновении */
+.leaveFrom {
+  @apply opacity-100;
+}
+
+/* Конечное состояние при исчезновении */
+.leaveTo {
+  @apply opacity-0;
+}
+
+/* Начальное состояние анимации панели */
+.panelEnterFrom {
+  @apply opacity-0 scale-95;
+}
+
+/* Конечное состояние анимации панели */
+.panelEnterTo {
+  @apply opacity-100 scale-100;
+}
+
+/* Начальное состояние исчезновения панели */
+.panelLeaveFrom {
+  @apply opacity-100 scale-100;
+}
+
+/* Конечное состояние исчезновения панели */
+.panelLeaveTo {
+  @apply opacity-0 scale-95;
+}

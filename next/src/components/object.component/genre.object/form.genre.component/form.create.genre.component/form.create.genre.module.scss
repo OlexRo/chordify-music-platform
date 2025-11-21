@@ -1,0 +1,65 @@
+/* Основной контейнер компонента */
+.container {
+  @apply relative;
+}
+
+/* Стили основной формы */
+.form {
+  @apply p-6;
+}
+
+/* Заголовок формы */
+.title {
+  @apply text-2xl font-bold text-center mb-6;
+}
+
+/* Секция с полями на всю ширину */
+.fullWidthSection {
+  @apply space-y-6 mb-6;
+}
+
+/* Обертка для отдельного поля ввода */
+.inputWrapper {
+  @apply space-y-2;
+}
+
+/* Стили сообщения об ошибке валидации */
+.errorMessage {
+  @apply text-red-500 text-sm;
+}
+
+/* Стили кнопки отправки формы */
+.submitButton {
+  @apply mt-4;
+}
+
+/* Метка для поля загрузки файла */
+.fileLabel {
+  @apply cursor-pointer block;
+}
+
+/* Скрытый нативный input для загрузки файла */
+.hiddenFileInput {
+  @apply opacity-0 absolute w-0 h-0;
+}
+
+/* Кастомное отображение поля загрузки файла */
+.fileCustomInput {
+  @apply flex items-center gap-2 w-full border-b py-1 text-textMuted;
+  @apply hover:text-primaryAccent transition-colors;
+}
+
+/* Иконка загрузки файла */
+.uploadIcon {
+  @apply text-sm;
+}
+
+/* Блок с информацией о добавленном файле */
+.fileAdded {
+  @apply flex items-center gap-2 mt-2 text-green-500 text-sm;
+}
+
+/* Иконка подтверждения добавления файла */
+.checkIcon {
+  @apply text-sm;
+}

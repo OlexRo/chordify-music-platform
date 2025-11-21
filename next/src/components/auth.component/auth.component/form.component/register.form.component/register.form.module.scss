@@ -1,0 +1,118 @@
+/* Основной контейнер формы регистрации */
+.container {
+  @apply relative;
+}
+
+/* Обертка для формы регистрации */
+.formCover {
+  @apply flex flex-col justify-center items-center;
+}
+
+/* Шапка формы с логотипом и описанием */
+.header {
+  @apply flex flex-col mb-[30px] w-full;
+}
+
+/* Контейнер для логотипа */
+.logoContainer {
+  @apply flex items-center gap-3 mb-[20px];
+}
+
+/* Текст логотипа */
+.logoText {
+  @apply text-buttonAccent font-bold text-[18px];
+}
+
+/* Заголовок формы (если используется) */
+.title {
+  @apply text-[28px] mb-[20px] self-start;
+}
+
+/* Основное описание под логотипом */
+.description {
+  @apply mb-[10px] text-dynamicBase text-textMuted;
+}
+
+/* Дополнительное описание под основным */
+.descriptionLite {
+  @apply mb-[10px] text-dynamicLite text-textMuted;
+}
+
+/* Обертка для поля ввода */
+.inputWrapper {
+  @apply w-full mb-[30px];
+}
+
+/* Сообщение об ошибке валидации */
+.errorMessage {
+  @apply mt-[10px] text-red-500 text-sm;
+}
+
+/* Кнопка отправки формы */
+.submitButton {
+  @apply w-full mb-[23px];
+}
+
+/* Разделитель для социальных сетей */ 
+.socialDivider { 
+  @apply w-full mb-[10px] flex flex-col items-center;
+}
+
+/* Линия разделителя */
+.dividerLine {
+  @apply w-full flex items-center;
+}
+
+/* Элемент линии разделителя */
+.line {
+  @apply flex-grow h-px bg-gray-300;
+}
+
+/* Текст в разделителе ("Или") */
+.dividerText {
+  @apply px-2.5 text-textMuted;
+}
+
+/* Контейнер для кнопок социальных сетей */
+.socialButtons {
+  @apply w-full my-[20px] flex gap-4;
+}
+
+/* Кнопка социальной сети */
+.socialButton {
+  @apply w-full px-4 py-2 border text-white rounded;
+}
+
+/* Контейнер поля ввода (для позиционирования иконки) */
+.inputContainer {
+  @apply relative;
+}
+
+/* Кнопка переключения видимости пароля */
+.passwordToggle {
+  @apply absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-gray-600 focus:outline-none;
+}
+
+/* Иконка глаза (показать/скрыть пароль) */
+.eyeIcon {
+  @apply w-5 h-5;
+}
+
+.recaptchaContainer {
+  @apply w-full mb-[25px]; // Добавляем margin по вертикали
+  // Убираем transform и центрирование
+  & > div {
+    width: 100% !important; // Принудительно растягиваем на всю ширину
+    display: flex;
+    justify-content: center;
+    // Стили для самого виджета reCAPTCHA
+    .g-recaptcha {
+      width: 100% !important;
+      display: flex;
+      justify-content: center;
+      & > div {
+        width: 100% !important;
+      }
+    }
+  }
+}

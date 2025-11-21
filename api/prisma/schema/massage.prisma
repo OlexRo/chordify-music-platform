@@ -1,0 +1,17 @@
+model Massage {
+  id            Int           @id @default(autoincrement())
+  textMassage   String        @db.Text
+  statusMassage MassageStatus @default(pending)
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @default(now()) @updatedAt
+  userId        Int
+  User          User          @relation("MassageUser", fields: [userId], references: [id], onDelete: Cascade)
+  blockedUserId Int?
+  blockedUser   BlockedUser?  @relation("BlockedUserMessages", fields: [blockedUserId], references: [id], onDelete: Cascade)
+}
+
+enum MassageStatus {
+  pending
+  reviewed
+  resolved
+}

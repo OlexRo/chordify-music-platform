@@ -1,0 +1,22 @@
+/* Основной контейнер для песен */
+.songsGrid {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr); /* Две колонки */
+	gap: 20px; /* Расстояние между элементами */
+	width: 100%; /* Занимает всю ширину */
+}
+
+/* Адаптация для мобильных устройств */
+@media (max-width: 768px) {
+	.songsGrid {
+		grid-template-columns: 1fr; /* Одна колонка на мобильных устройствах */
+	}
+}
+
+.genreNewsContainer {
+	@apply mt-[40px] w-full flex-col;
+}
+
+.headerContainer {
+	@apply flex justify-center items-center gap-5
+}

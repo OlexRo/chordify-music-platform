@@ -1,0 +1,38 @@
+/* button.section.module.scss */
+.container {
+  @apply relative w-auto flex gap-5 mt-[40px] sm:mt-[0px];
+}
+
+.activeIndicator {
+  @apply absolute top-0 left-0 bg-buttonAccentHover rounded-[5px] 
+  transition-all duration-500 ease-in-out;
+}
+
+.button {
+  @apply px-5 h-[30px] w-full max-w-[900px] relative z-10 text-dynamicBase line-clamp-1 sm:w-auto
+  flex items-center justify-center gap-2;
+}
+
+.desktopLabel {
+  display: block;
+}
+
+.mobileIcon {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .desktopLabel {
+    display: none;
+  }
+  
+  .mobileIcon {
+    display: block;
+  }
+  
+  .button {
+    padding: 8px 12px;
+    min-width: 100px;
+    justify-content: center;
+  }
+}

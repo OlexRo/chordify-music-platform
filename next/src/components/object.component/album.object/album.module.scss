@@ -1,0 +1,103 @@
+@import '../../../styles/gradientOverlay.scss';
+
+/* Карточка альбома с адаптивными размерами и фоновым изображением */
+.albumCard {
+  @apply relative rounded-[10px] cursor-pointer;
+  width: calc((100vw - 480px) / (1280 - 480) * (205 - 130) + 130px);
+  height: calc((100vw - 480px) / (1280 - 480) * (205 - 130) + 130px);
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Градиентный оверлей поверх изображения альбома */
+.gradientOverlay {
+  @apply absolute inset-0 gradient-overlay;
+}
+
+/* Полупрозрачный чёрный оверлей, отображаемый при наведении */
+.hoverOverlay {
+  @apply absolute inset-0 bg-black opacity-0 group-hover:opacity-50 transition-opacity duration-300 rounded-[10px];
+}
+
+/* Контейнер с интерактивными элементами, появляется при наведении */
+.interactiveContainer {
+  @apply absolute inset-0 flex z-10 opacity-0 transition-all duration-500 ease-in-out hover:opacity-100 hover:transition-opacity;
+}
+
+/* Контейнер для кнопок (например, избранное, счетчик) */
+.buttonsContainer {
+  @apply absolute top-0 right-0 flex p-2 gap-2 bg-black bg-opacity-70 rounded-bl-md;
+}
+
+/* Кнопка добавления в избранное */
+.favoriteButton {
+  @apply w-8 h-8 flex items-center justify-center rounded-full;
+}
+
+/* Кнопка-счетчик с иконкой (например, количество прослушиваний) */
+.counterButton {
+  @apply w-8 h-8 flex items-center justify-center rounded-full text-neutralWhite;
+}
+
+/* Иконка альбома (по умолчанию) */
+.iconAlbum {
+  @apply w-[30px] h-[30px] text-neutralWhite;
+}
+
+/* Иконка альбома в активном состоянии */
+.iconAlbumActive {
+  @apply w-[30px] h-[30px] text-buttonActive;
+}
+
+/* Ссылка, оборачивающая весь альбом */
+.albumLink {
+  @apply h-full w-full;
+}
+
+/* Контейнер с информацией об альбоме (название, исполнитель) */
+.albumInfo {
+  @apply relative w-full h-full flex flex-col justify-end px-[20px] py-[15px];
+}
+
+/* Название альбома */
+.albumTitle {
+  @apply text-dynamicMediumTitle mb-[5px];
+}
+
+/* Имя исполнителя */
+.albumSinger {
+  @apply text-dynamicLite text-textMuted;
+}
+
+.inactiveAlbum {
+  opacity: 0.7;
+  filter: grayscale(50%);
+  .gradientOverlay {
+    background: rgba(0, 0, 0, 0.6);
+  }
+  .albumLink {
+    pointer-events: none;
+    cursor: default;
+  }
+}
+
+.statusIndicator {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 10;
+  cursor: pointer;
+  &:hover {
+    opacity: 0.8;
+  }
+}
+
+.statusIconActive {
+  color: #4ade80;
+}
+
+.statusIconInactive {
+  color: #ef4444;
+}
